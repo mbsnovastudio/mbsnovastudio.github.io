@@ -16,6 +16,22 @@
 <link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v=7">
+<style>
+.product--puffypals::before {
+  background:
+    radial-gradient(55% 80% at 80% 50%, rgba(150, 120, 255, .26), transparent 70%),
+    radial-gradient(60% 70% at 0% 0%, rgba(255, 150, 200, .16), transparent 70%),
+    linear-gradient(135deg, #1e1a3c, #0f0e24);
+}
+.product--shothappens::before {
+  background:
+    radial-gradient(55% 80% at 20% 50%, rgba(40, 170, 160, .24), transparent 70%),
+    radial-gradient(60% 70% at 100% 0%, rgba(240, 120, 70, .14), transparent 70%),
+    linear-gradient(135deg, #0f2233, #0a1020);
+}
+.product--shothappens .product-media { order: -1; }
+@media (max-width: 900px) { .product--shothappens .product-media { order: 0; } }
+</style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MBS Nova Studio">
 <meta property="og:url" content="https://mbsnovastudio.com/">
@@ -119,10 +135,12 @@
           <div class="icons">
             <img src="/assets/img/jewelia-icon.webp" alt="" width="40" height="40">
             <img src="/assets/img/jarlings-icon.webp" alt="" width="40" height="40">
+            <img src="/assets/img/puffy-pals-icon.webp" alt="" width="40" height="40">
+            <img src="/assets/img/shot-happens-icon.webp" alt="" width="40" height="40">
             <img src="/assets/img/kasa-icon.webp" alt="" width="40" height="40">
           </div>
-          <p lang="tr"><strong>Jewelia</strong>, <strong>Jarlings</strong> ve <strong>MBS Kasa</strong> Google Play'de yayında, Jewelia ve Jarlings App Store'da da; yenileri ve diğer iOS sürümleri yolda</p>
-          <p lang="en"><strong>Jewelia</strong>, <strong>Jarlings</strong> and <strong>MBS Kasa</strong> are live on Google Play, and Jewelia and Jarlings are on the App Store too; more games, apps and iOS versions are on the way</p>
+          <p lang="tr"><strong>Jewelia</strong>, <strong>Jarlings</strong>, <strong>Puffy Pals</strong>, <strong>Shot Happens</strong> ve <strong>MBS Kasa</strong> Google Play'de yayında, Jewelia ve Jarlings App Store'da da; yenileri yolda</p>
+          <p lang="en"><strong>Jewelia</strong>, <strong>Jarlings</strong>, <strong>Puffy Pals</strong>, <strong>Shot Happens</strong> and <strong>MBS Kasa</strong> are live on Google Play, and Jewelia and Jarlings are on the App Store too; more games and apps are on the way</p>
         </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
@@ -140,8 +158,8 @@
       <div class="section-head reveal">
         <p class="kicker"><span lang="tr">Ürünler</span><span lang="en">Products</span></p>
         <h2><span lang="tr">Oyunlarımız ve uygulamalarımız</span><span lang="en">Our games &amp; apps</span></h2>
-        <p lang="tr">Her biri tek bir işi çok iyi yapmak için tasarlandı. Hepsi ücretsiz: Google Play'de; Jewelia ve Jarlings App Store'da da, diğerleri yakında.</p>
-        <p lang="en">Each one is designed to do one thing really well. All free: on Google Play now, with Jewelia and Jarlings also on the App Store and the rest coming soon.</p>
+        <p lang="tr">Her biri tek bir işi çok iyi yapmak için tasarlandı. Hepsi ücretsiz: Google Play'de; Jewelia ve Jarlings App Store'da da.</p>
+        <p lang="en">Each one is designed to do one thing really well. All free: on Google Play now, with Jewelia and Jarlings also on the App Store.</p>
       </div>
 
       <div class="products">
@@ -233,6 +251,90 @@
               <div class="phone"><img src="/assets/img/jarlings/01.webp" alt="" width="540" height="960" loading="lazy"></div>
               <div class="phone"><img src="/assets/img/jarlings/05.webp" alt="" width="540" height="960" loading="lazy"></div>
               <div class="phone"><img src="/assets/img/jarlings/04.webp" alt="" width="540" height="960" loading="lazy"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product product--puffypals reveal" aria-labelledby="p-puffy-pals">
+          <div class="product-body">
+            <div class="product-head">
+              <img class="app-icon" src="/assets/img/puffy-pals-icon.webp" alt="Puffy Pals" width="72" height="72" loading="lazy">
+              <div>
+                <h3 id="p-puffy-pals">Puffy Pals</h3>
+                <p class="product-kind"><span lang="tr">Rüzgâr bulmacası</span><span lang="en">Wind puzzle</span></p>
+              </div>
+            </div>
+            <p class="product-lead" lang="tr">Pofuduk pal'lar evlerine dönmek istiyor. Parmağınızı kaydırıp rüzgârı estirin ve her birini kendi rengindeki yuvaya ulaştırın.</p>
+            <p class="product-lead" lang="en">Fluffy pals just want to go home. Swipe to blow the wind and send each one to the nest of its own color.</p>
+            <ul class="checks" lang="tr">
+              <li>Tek bir rüzgâr herkesi birden hareket ettirir; her hamle önemlidir</li>
+              <li>Bal, uykucu pal'lar, portallar, boya bulutları ve bağlı ikizler teker teker gelir</li>
+              <li>Süre yok, can yok; her hamleyi geri alın</li>
+              <li>Her bölümün çözülebildiği denetlendi; internetsiz oynanır</li>
+            </ul>
+            <ul class="checks" lang="en">
+              <li>One gust moves everyone at once, so every move counts</li>
+              <li>Honey, sleepy pals, portals, paint clouds and linked twins arrive one at a time</li>
+              <li>No timers and no lives; undo any move</li>
+              <li>Every level is checked to be solvable; plays offline</li>
+            </ul>
+            <p class="product-meta" lang="tr">Ücretsiz · Reklam içerir · Uygulama içi satın alma · 12 dil</p>
+            <p class="product-meta" lang="en">Free · Contains ads · In-app purchases · 12 languages</p>
+            <div class="product-actions">
+              <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mbsnovastudio.puffypals">
+                <img lang="tr" src="/assets/img/google-play-tr.png" alt="Puffy Pals'ı Google Play'den indirin" width="175" height="52" loading="lazy">
+                <img lang="en" src="/assets/img/google-play-en.png" alt="Get Puffy Pals on Google Play" width="175" height="52" loading="lazy">
+              </a>
+              <a class="link-arrow" href="/puffy-pals/"><span lang="tr">Oyunu inceleyin</span><span lang="en">View the game</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="product-media" aria-hidden="true">
+            <div class="phones">
+              <div class="phone"><img src="/assets/img/puffy-pals/01.webp" alt="" width="540" height="960" loading="lazy"></div>
+              <div class="phone"><img src="/assets/img/puffy-pals/02.webp" alt="" width="540" height="960" loading="lazy"></div>
+              <div class="phone"><img src="/assets/img/puffy-pals/03.webp" alt="" width="540" height="960" loading="lazy"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="product product--shothappens reveal" aria-labelledby="p-shot-happens">
+          <div class="product-body">
+            <div class="product-head">
+              <img class="app-icon" src="/assets/img/shot-happens-icon.webp" alt="Shot Happens" width="72" height="72" loading="lazy">
+              <div>
+                <h3 id="p-shot-happens">Shot Happens</h3>
+                <p class="product-kind"><span lang="tr">Tek dokunuşlu arcade</span><span lang="en">One-tap arcade</span></p>
+              </div>
+            </div>
+            <p class="product-lead" lang="tr">Hedef dönüyor ve her atış için tek dokunuşunuz var. Her oku boş bir yere saplayın; saplanmış olana sakın değmeyin.</p>
+            <p class="product-lead" lang="en">A target spins and you get one tap per shot. Land every dart in a free spot, and don't hit what's already stuck.</p>
+            <ul class="checks" lang="tr">
+              <li>Herkesin bir saniyede kapacağı tek dokunuşlu oynanış</li>
+              <li>Her biri bir boss ile biten bölümler</li>
+              <li>Altı özel dünya ve toplanacak yeni atış görünümleri</li>
+              <li>Günlük ödüller ve günlük görevler; internetsiz oynanır</li>
+            </ul>
+            <ul class="checks" lang="en">
+              <li>One-tap controls anyone can pick up in a second</li>
+              <li>Chapters that each end with a boss level</li>
+              <li>Six unique worlds, with new projectile looks to collect</li>
+              <li>Daily rewards and daily missions; plays offline</li>
+            </ul>
+            <p class="product-meta" lang="tr">Ücretsiz · Reklam içerir · Uygulama içi satın alma · 12 dil</p>
+            <p class="product-meta" lang="en">Free · Contains ads · In-app purchases · 12 languages</p>
+            <div class="product-actions">
+              <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mbsnovastudio.shothappens">
+                <img lang="tr" src="/assets/img/google-play-tr.png" alt="Shot Happens'i Google Play'den indirin" width="175" height="52" loading="lazy">
+                <img lang="en" src="/assets/img/google-play-en.png" alt="Get Shot Happens on Google Play" width="175" height="52" loading="lazy">
+              </a>
+              <a class="link-arrow" href="/shot-happens/"><span lang="tr">Oyunu inceleyin</span><span lang="en">View the game</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="product-media" aria-hidden="true">
+            <div class="phones">
+              <div class="phone"><img src="/assets/img/shot-happens/01.webp" alt="" width="540" height="960" loading="lazy"></div>
+              <div class="phone"><img src="/assets/img/shot-happens/02.webp" alt="" width="540" height="960" loading="lazy"></div>
+              <div class="phone"><img src="/assets/img/shot-happens/04.webp" alt="" width="540" height="960" loading="lazy"></div>
             </div>
           </div>
         </article>
@@ -359,8 +461,8 @@
           </div>
           <div class="topic">
             <h3><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></h3>
-            <p lang="tr">Verilerinize ilişkin ayrıntılar: <a href="/jewelia-privacy/">Jewelia</a>, <a href="/jarlings-privacy/">Jarlings</a> ve <a href="https://mbs-kasa.mbsnova.workers.dev/privacy">MBS Kasa</a> gizlilik politikaları.</p>
-            <p lang="en">How we handle your data: the <a href="/jewelia-privacy/">Jewelia</a>, <a href="/jarlings-privacy/">Jarlings</a> and <a href="https://mbs-kasa.mbsnova.workers.dev/privacy">MBS Kasa</a> privacy policies.</p>
+            <p lang="tr">Verilerinize ilişkin ayrıntılar: <a href="/jewelia-privacy/">Jewelia</a>, <a href="/jarlings-privacy/">Jarlings</a>, <a href="/puffy-pals-privacy/">Puffy Pals</a>, <a href="/shot-happens-privacy/">Shot Happens</a> ve <a href="https://mbs-kasa.mbsnova.workers.dev/privacy">MBS Kasa</a> gizlilik politikaları.</p>
+            <p lang="en">How we handle your data: the <a href="/jewelia-privacy/">Jewelia</a>, <a href="/jarlings-privacy/">Jarlings</a>, <a href="/puffy-pals-privacy/">Puffy Pals</a>, <a href="/shot-happens-privacy/">Shot Happens</a> and <a href="https://mbs-kasa.mbsnova.workers.dev/privacy">MBS Kasa</a> privacy policies.</p>
           </div>
         </div>
       </div>
@@ -392,6 +494,8 @@
         <ul>
           <li><a href="/jewelia/">Jewelia</a></li>
           <li><a href="/jarlings/">Jarlings</a></li>
+          <li><a href="/puffy-pals/">Puffy Pals</a></li>
+          <li><a href="/shot-happens/">Shot Happens</a></li>
           <li><a href="/kasa/">MBS Kasa</a></li>
           <li><a href="https://play.google.com/store/apps/developer?id=MBS+Nova+Studio"><span lang="tr">Google Play sayfamız</span><span lang="en">Our Google Play page</span></a></li>
         </ul>
@@ -402,6 +506,9 @@
           <li><a href="/privacy/"><span lang="tr">Stüdyo gizlilik politikası</span><span lang="en">Studio privacy policy</span></a></li>
           <li><a href="/jewelia-privacy/"><span lang="tr">Jewelia gizlilik politikası</span><span lang="en">Jewelia privacy policy</span></a></li>
           <li><a href="/jarlings-privacy/"><span lang="tr">Jarlings gizlilik politikası</span><span lang="en">Jarlings privacy policy</span></a></li>
+          <li><a href="/puffy-pals-privacy/"><span lang="tr">Puffy Pals gizlilik politikası</span><span lang="en">Puffy Pals privacy policy</span></a></li>
+          <li><a href="/shot-happens-privacy/"><span lang="tr">Shot Happens gizlilik politikası</span><span lang="en">Shot Happens privacy policy</span></a></li>
+          <li><a href="/shot-happens-terms/"><span lang="tr">Shot Happens kullanım koşulları</span><span lang="en">Shot Happens terms of use</span></a></li>
           <li><a href="https://mbs-kasa.mbsnova.workers.dev/privacy"><span lang="tr">MBS Kasa gizlilik politikası</span><span lang="en">MBS Kasa privacy policy</span></a></li>
         </ul>
       </div>
