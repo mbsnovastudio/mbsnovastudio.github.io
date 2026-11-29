@@ -269,10 +269,11 @@ html[data-lang="en"] .phone .shot-jewelia { background-image: url(/assets/img/je
 .hero .lead { color: var(--muted); font-size: clamp(1.06rem, 1rem + .3vw, 1.2rem); max-width: 560px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .hero-proof { display: flex; align-items: center; gap: 14px; margin-top: 38px; color: var(--muted); font-size: .92rem; }
-.hero-proof .icons { display: flex; }
+.hero-proof .icons { display: flex; flex: none; }
 .hero-proof .icons img { width: 40px; height: 40px; border-radius: 11px; border: 2px solid var(--bg); }
 .hero-proof .icons img + img { margin-left: -10px; }
 .hero-proof strong { color: var(--text); font-weight: 600; }
+@media (max-width: 520px) { .hero-proof { flex-direction: column; align-items: flex-start; } }
 
 .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; min-height: 520px; }
 .hero-visual .glow {
