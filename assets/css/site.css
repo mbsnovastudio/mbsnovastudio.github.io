@@ -371,6 +371,7 @@ html[data-lang="en"] .phone .shot-jewelia { background-image: url(/assets/img/je
 }
 .contact-card h2 { font-size: clamp(2rem, 1.4rem + 2.2vw, 2.9rem); }
 .contact-card > p:not(.kicker) { color: var(--muted); max-width: 560px; margin: 16px auto 0; font-size: 1.08rem; }
+.contact-card > p a { overflow-wrap: anywhere; }
 .email-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
 .copy-btn[data-copied="true"] { border-color: var(--line-gold); color: var(--gold-2); }
 .copy-btn .c-done, .copy-btn[data-copied="true"] .c-idle { display: none; }
