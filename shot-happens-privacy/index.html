@@ -21,7 +21,8 @@
 <p><b>Shot Happens</b> ("the game") is a free arcade game by <b>MBS Nova Studio</b> ("we", "us"). It shows ads (Google
 AdMob) and offers an optional subscription, Shot Happens Plus, and coin packs, bought through Google Play or the App Store. The game has
 no account and we run no servers of our own: your progress stays on your device. The ad service and the purchase library
-process some device data, as described below.</p>
+process some device data, and, only if your consent choice allows it, Google Analytics for Firebase receives anonymous
+gameplay statistics, as described below.</p>
 
 <h2>1. Data stored on your device</h2>
 <p>Your progress (current level, stars, coins, experience, chosen theme and projectile looks, daily missions and rewards,
@@ -64,10 +65,25 @@ project, purchase-system events (for example store connection, purchase started,
 diagnostics. Not your name, account or payment details. This data is encrypted in transit and processed by Unity under the
 <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
 
-<h2>4. Game engine</h2>
+<h2>4. Game engine and game statistics</h2>
 <p>The game is made with the Unity engine, which may send anonymous technical information about the device (for example
 device model, operating system, graphics hardware) to Unity Technologies when the game is first started, under the
 <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. The game does not use Unity Analytics.</p>
+<p><b>Game statistics (Google Analytics for Firebase).</b> To see which levels are too hard or too easy, the game sends
+gameplay events to Google Analytics for Firebase: a level started, cleared or failed, with the level number, the attempt
+number, the number of stars, whether the second chance was used and the theme, together with Firebase's own usage
+measurements (for example first open, sessions, engagement time, app updates, when an ad is requested or shown (reported by
+Google's ads SDK), and purchases made through Google Play or the App Store: product, price and currency). They are linked to a random app-instance ID that Firebase creates for this
+installation, not to your name, account, email or advertising ID; the game turns off Firebase's collection of the
+advertising ID and does not use the statistics for advertising or ad personalisation. Firebase also processes device and app
+information (for example device model, operating system, app version, language) and the IP address, from which it derives
+an approximate location (country or region); the IP address itself is not stored by Google Analytics.
+Collection is <b>off</b> at every start until your consent choice allows it: where consent is required (for example in the
+EEA, the UK and Switzerland) only if you allow storage on your device and measurement in the consent form (you can change it
+with the PRIVACY CHOICES button); elsewhere it is on unless you are under 18. Players under 18 are never measured
+(section 7). Google keeps the event data for the retention period set in our Google Analytics property (2 months) and
+processes it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
+<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. We see only aggregated reports.</p>
 
 <h2>5. Feedback</h2>
 <p>The FEEDBACK button on the themes screen lets you report a bug, suggest an idea or make a complaint. It opens your own
@@ -92,7 +108,8 @@ data from children under 13.</p>
 <p><b>Age range from the store.</b> On Android, when the game starts it asks Google Play for your age range (Google Play
 Age Signals, where Google offers it; on iOS Apple's Declared Age Range will be used the same way). It is used for one thing
 only: if the range shows you are under 18, the game shows you no ads at all - the ad service is not started and no ad is
-requested - and the ad offers (second chance, double coins, daily ad bonus) are hidden. The age range stays on your device:
+requested - the optional rewards (second chance, double coins, daily bonus) come without an ad, a few times a day, and no
+game statistics are collected (section 4). The age range stays on your device:
 it is not sent to us, to the ad service or to anyone else, and it is not used for advertising, profiling or analytics. The
 game only remembers on the device that ads are off for an under-18 player. No ad is requested before the store has answered.
 If no age range is available, the game works as described in section 2.</p>
@@ -120,7 +137,8 @@ contact us with any request or question at the address below; we answer within 3
 <p><b>Shot Happens</b> ("oyun"), <b>MBS Nova Studio</b>'nun ("biz") ücretsiz bir arcade oyunudur. Reklam gösterir (Google
 AdMob) ve Google Play ya da App Store üzerinden alınan isteğe bağlı bir abonelik (Shot Happens Plus) ile altın paketleri sunar. Oyunda hesap yoktur
 ve kendi sunucumuz yoktur: ilerlemeniz cihazınızda kalır. Reklam hizmeti ve satın alma kütüphanesi aşağıda anlatılan bazı
-cihaz verilerini işler.</p>
+cihaz verilerini işler; yalnızca izin seçiminiz izin verirse Google Analytics for Firebase'e anonim oyun istatistikleri
+gider.</p>
 
 <h2>1. Cihazınızda saklanan veriler</h2>
 <p>İlerlemeniz (bulunduğunuz bölüm, yıldızlar, altınlar, deneyim puanı, seçtiğiniz tema ve mermi görünümleri, günlük görevler ve
@@ -163,10 +181,27 @@ satın alma olayları (örneğin mağaza bağlantısı, satın almanın başlama
 tanılaması. Adınız, hesabınız veya ödeme bilgileriniz değil. Veriler aktarım sırasında şifrelenir ve Unity tarafından
 <a href="https://unity.com/legal/privacy-policy">Unity Gizlilik Politikası</a> kapsamında işlenir.</p>
 
-<h2>4. Oyun motoru</h2>
+<h2>4. Oyun motoru ve oyun istatistikleri</h2>
 <p>Oyun Unity motoruyla yapılmıştır; motor, oyun ilk açıldığında cihazla ilgili anonim teknik bilgileri (örneğin cihaz
 modeli, işletim sistemi, grafik donanımı) <a href="https://unity.com/legal/privacy-policy">Unity Gizlilik Politikası</a>
 kapsamında Unity Technologies'e gönderebilir. Oyun Unity Analytics kullanmaz.</p>
+<p><b>Oyun istatistikleri (Google Analytics for Firebase).</b> Hangi bölümlerin fazla zor ya da kolay olduğunu görmek için
+oyun, Google Analytics for Firebase'e oyun olayları gönderir: bir bölümün başlaması, geçilmesi ya da kaybedilmesi; bölüm
+numarası, deneme numarası, yıldız sayısı, ikinci şansın kullanılıp kullanılmadığı ve tema. Bunlara Firebase'in kendi
+kullanım ölçümleri eklenir (örneğin ilk açılış, oturumlar, etkileşim süresi, uygulama güncellemeleri, reklamın istenmesi ya
+da gösterilmesi (Google'ın reklam SDK'sı bildirir) ve Google Play ya da App Store üzerinden yapılan satın almalar: ürün, fiyat
+ve para birimi). Olaylar adınıza, hesabınıza, e-postanıza ya da
+reklam kimliğinize değil, Firebase'in bu kurulum için oluşturduğu rastgele bir uygulama örneği kimliğine bağlıdır; oyun
+Firebase'in reklam kimliği toplamasını kapatır ve istatistikleri reklam ya da reklam kişiselleştirmesi için kullanmaz.
+Firebase ayrıca cihaz ve uygulama bilgisini (örneğin cihaz modeli, işletim sistemi, uygulama sürümü, dil) ve IP adresini
+işler; IP adresinden yaklaşık konum (ülke ya da bölge) çıkarır, IP adresinin kendisi Google Analytics'te saklanmaz.
+Toplama her açılışta, izin seçiminiz izin verene kadar <b>kapalıdır</b>: iznin gerektiği yerlerde (örneğin AEA, Birleşik
+Krallık ve İsviçre) yalnızca izin formunda cihazda depolamaya ve ölçüme izin verirseniz açılır (seçiminizi GİZLİLİK
+TERCİHLERİ düğmesiyle değiştirebilirsiniz); diğer yerlerde 18 yaşından küçük değilseniz açıktır. 18 yaş altındaki
+oyuncular hiç ölçülmez (7. bölüm). Google olay verilerini Google Analytics mülkümüzde ayarlı saklama süresi (2 ay) boyunca
+tutar ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ile
+<a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgileri</a> kapsamında işler. Biz yalnızca
+toplu raporları görürüz.</p>
 
 <h2>5. Geri bildirim</h2>
 <p>Temalar ekranındaki GERİ BİLDİRİM düğmesiyle hata bildirebilir, öneri gönderebilir ya da şikayette bulunabilirsiniz. Düğme,
@@ -191,7 +226,8 @@ kişisel veri toplamayız.</p>
 <p><b>Mağazadan gelen yaş aralığı.</b> Android'de oyun açılırken Google Play'den yaş aralığınızı ister (Google'ın sunduğu
 yerlerde Google Play Age Signals; iOS'ta Apple'ın Declared Age Range özelliği aynı şekilde kullanılacak). Bu bilgi yalnız
 tek bir amaçla kullanılır: yaş aralığı 18 yaşından küçük olduğunuzu gösteriyorsa oyun size hiç reklam göstermez - reklam
-hizmeti başlatılmaz, reklam istenmez - ve reklamlı teklifler (ikinci şans, iki kat altın, günlük reklam ödülü) gizlenir.
+hizmeti başlatılmaz, reklam istenmez -, isteğe bağlı ödüller (ikinci şans, iki kat altın, günlük ödül) günde birkaç kez
+reklamsız verilir ve oyun istatistiği toplanmaz (4. bölüm).
 Yaş aralığı cihazınızda kalır: bize, reklam hizmetine ya da başka birine gönderilmez; reklam, profil çıkarma veya analiz
 için kullanılmaz. Oyun cihazda yalnızca 18 yaş altı bir oyuncu için reklamların kapalı olduğunu hatırlar. Yaş aralığı
 yoksa oyun 2. bölümde anlatıldığı gibi çalışır. Mağaza yanıt vermeden hiçbir reklam istenmez.</p>
