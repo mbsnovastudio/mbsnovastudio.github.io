@@ -6,6 +6,7 @@ Source of https://mbsnovastudio.com (GitHub Pages, custom domain in `CNAME`). Pl
 |---|---|
 | `index.html` | Studio home (constellation menu); own files `assets/css/home.css`, `assets/js/home.js`, `assets/img/home/`, `assets/video/home/`. Game data lives in the HTML (`.sc` data attributes, `.pn`, `.s`) |
 | `jewelia/index.html` | Jewelia product page, new game page design; own files `assets/css/oyun.css` (on top of `home.css`), `assets/js/oyun.js`, `assets/video/jewelia/`, room and power-up images in `assets/img/jewelia/`. Raise `?v=N` here too when these change |
+| `jarlings/index.html` | Jarlings product page, same game page design; own files `assets/css/jarlings.css`, `assets/js/jarlings.js` (playable board, haven steps), haven stages and jar art in `assets/img/jarlings/` |
 | `kasa/index.html` | MBS Kasa product page |
 | `404.html` | Not-found page |
 

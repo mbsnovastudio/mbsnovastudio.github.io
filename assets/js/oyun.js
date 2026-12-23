@@ -2,7 +2,7 @@
 var R=document.documentElement,qs=new URLSearchParams(location.search),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,ua=navigator.userAgent;R.classList.add('js');
 if(/android/i.test(ua))R.dataset.os='and';else if(/iphone|ipad|ipod/i.test(ua))R.dataset.os='ios';
 var stop=calm,ps=q('.ps'),vs=q('video');
-function lang(l,k){R.dataset.lang=R.lang=l;document.title=R.dataset[l=='tr'?'titleTr':'titleEn'];var sc=document.querySelector('.sec');sc.setAttribute('aria-label',sc.dataset[l]);document.getElementById('mb').setAttribute('aria-label',l=='tr'?'Menü':'Menu');q('.oda input').forEach(function(i){i.setAttribute('aria-label',i.dataset[l])});lab();if(k)try{localStorage.setItem('lang',l)}catch(e){}}
+function lang(l,k){R.dataset.lang=R.lang=l;document.title=R.dataset[l=='tr'?'titleTr':'titleEn'];document.getElementById('mb').setAttribute('aria-label',l=='tr'?'Menü':'Menu');q('[data-en][data-tr]').forEach(function(i){i.setAttribute('aria-label',i.dataset[l])});lab();if(k)try{localStorage.setItem('lang',l)}catch(e){}}
 function lab(){var tr=R.lang=='tr';ps.forEach(function(b){b.classList.toggle('d',stop);b.setAttribute('aria-label',stop?(tr?'Görüntüyü oynat':'Play motion'):(tr?'Görüntüyü durdur':'Pause motion'))})}
 var l0=qs.get('lang');if(l0!='tr'&&l0!='en'){try{l0=localStorage.getItem('lang')}catch(e){}if(l0!='tr'&&l0!='en')l0=/^tr\b/i.test(navigator.language||'')?'tr':'en'}lang(l0);
 document.getElementById('lg').onclick=function(){lang(R.lang=='en'?'tr':'en',1)};
@@ -12,12 +12,13 @@ function oy(v,g){v._g=g;if(g&&!stop){if(!v.src&&v.dataset.src)v.src=v.dataset.sr
 var io=new IntersectionObserver(function(E){E.forEach(function(e){oy(e.target,e.isIntersecting)})},{threshold:.25});vs.forEach(function(v){if(calm)v.removeAttribute('autoplay');io.observe(v)});
 ps.forEach(function(b){b.onclick=function(){stop=!stop;lab();vs.forEach(function(v){oy(v,v._g)})}});
 // Güçlendiriciler: klipler sırayla oynar; ziyaretçi birini seçince o klip döner, sıra durur
-var gv=document.querySelector('.hv video'),gb=q('.gc button'),gi=0,yol=gv.dataset.src.replace(/[^\/]+$/,'');
+var gv=document.querySelector('.hv video');if(gv)(function(){var gb=q('.gc button'),gi=0,yol=gv.dataset.src.replace(/[^\/]+$/,'');
 function guc(i){gi=i;gb.forEach(function(b,k){b.setAttribute('aria-pressed',k==i);b.style.setProperty('--i',0)});var n=gb[i].dataset.g;gv.poster=yol+'g-'+n+'.jpg';gv.src=yol+'g-'+n+'.mp4'}
 var pi=new IntersectionObserver(function(E){if(E[0].isIntersecting){if(!gv.poster)gv.poster=gv.dataset.poster;pi.disconnect()}},{rootMargin:'500px'});pi.observe(gv);
 gb.forEach(function(b,i){b.onclick=function(){gv.loop=true;guc(i);if(stop){gv.currentTime=0;gv.play().catch(function(){})}else oy(gv,1)}});
 gv.onended=function(){if(stop)return;guc((gi+1)%gb.length);if(gv._g)gv.play().catch(function(){})};
 gv.ontimeupdate=function(){if(gv.duration)gb[gi].style.setProperty('--i',gv.currentTime/gv.duration)};
+})();
 // Alt bilgi listeleri (telefonda açılır)
 q('footer .fg>div').forEach(function(d){var h=d.querySelector('h2'),u=d.querySelector('ul');if(!h||!u||u.children.length<5)return;d.classList.add('fk');var b=document.createElement('button');b.type='button';b.setAttribute('aria-expanded',false);while(h.firstChild)b.appendChild(h.firstChild);h.appendChild(b);b.onclick=function(){b.setAttribute('aria-expanded',d.classList.toggle('ac'))}});
 // Oda onarımı: sürükle, dokun ya da ok tuşları
