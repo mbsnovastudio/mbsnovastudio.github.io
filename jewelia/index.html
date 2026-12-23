@@ -1,22 +1,10 @@
-<!doctype html>
-<html lang="en" data-lang="en"
-  data-title-tr="Jewelia: Mücevher Eşleştirme Bulmacası — MBS Nova Studio"
-  data-title-en="Jewelia: Jewel Match Puzzle — MBS Nova Studio">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jewelia: Jewel Match Puzzle — MBS Nova Studio</title>
-<script>(function(d){var l;try{l=localStorage.getItem('lang')}catch(e){}if(l!=='tr'&&l!=='en')l=/^tr\b/i.test(navigator.language||'')?'tr':'en';d.setAttribute('data-lang',l);d.lang=l;d.className+=' js';var t=d.getAttribute('data-title-'+l);if(t)document.title=t})(document.documentElement)</script>
+<!doctype html><html lang="en" data-lang="en" data-title-tr="Jewelia: Mücevher Eşleştirme Bulmacası — MBS Nova Studio" data-title-en="Jewelia: Jewel Match Puzzle — MBS Nova Studio"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jewelia: Jewel Match Puzzle — MBS Nova Studio</title><script>(function(d){var m=/[?&]lang=(tr|en)/.exec(location.search),l=m&&m[1],u=navigator.userAgent;if(!l){try{l=localStorage.getItem('lang')}catch(e){}if(l!='tr'&&l!='en')l=/^tr\b/i.test(navigator.language||'')?'tr':'en'}d.dataset.lang=d.lang=l;d.classList.add('js');document.title=d.dataset[l=='tr'?'titleTr':'titleEn'];if(/android/i.test(u))d.dataset.os='and';else if(/iphone|ipad|ipod/i.test(u))d.dataset.os='ios'})(document.documentElement)</script>
 <meta name="description" content="Jewelia is a free royal match-3 puzzle with hand-tuned levels that plays offline. Jewelia, elle ayarlanmış seviyeleriyle ücretsiz, kraliyet temalı bir 3'lü eşleştirme bulmacası.">
 <link rel="canonical" href="https://mbsnovastudio.com/jewelia/">
 <meta name="theme-color" content="#0b1029">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/img/jewelia-feature.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="/assets/css/site.css?v=7">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MBS Nova Studio">
 <meta property="og:url" content="https://mbsnovastudio.com/jewelia/">
@@ -44,288 +32,83 @@
   "author": { "@type": "Organization", "name": "MBS Nova Studio", "url": "https://mbsnovastudio.com/" }
 }
 </script>
-<script src="/assets/js/site.js?v=7" defer></script>
-</head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="gold-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5d892"/><stop offset="1" stop-color="#e2b65a"/></linearGradient>
-  </defs>
-  <symbol id="i-star" viewBox="0 0 24 24"><path fill="url(#gold-grad)" d="M12 0Q15.36 8.64 24 12Q15.36 15.36 12 24Q8.64 15.36 0 12Q8.64 8.64 12 0Z"/></symbol>
-  <symbol id="i-logo" viewBox="0 0 100 100"><defs><linearGradient id="lg-gF" gradientUnits="userSpaceOnUse" x1="12" y1="10" x2="88" y2="90"><stop offset="0" stop-color="#fff4d2"/><stop offset=".26" stop-color="#efc76c"/><stop offset=".52" stop-color="#c38f2b"/><stop offset=".76" stop-color="#f6dc94"/><stop offset="1" stop-color="#a5741e"/></linearGradient><linearGradient id="lg-gLine" gradientUnits="userSpaceOnUse" x1="10" y1="20" x2="90" y2="70"><stop offset="0" stop-color="#f6dc94"/><stop offset=".5" stop-color="#e2b65a"/><stop offset="1" stop-color="#f6dc94"/></linearGradient><linearGradient id="lg-gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f1d595"/></linearGradient><linearGradient id="lg-gSpk" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff8e6" stop-opacity=".95"/><stop offset="1" stop-color="#fff8e6" stop-opacity="0"/></linearGradient><linearGradient id="lg-gSpkD" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b8862b" stop-opacity=".95"/><stop offset="1" stop-color="#b8862b" stop-opacity="0"/></linearGradient><radialGradient id="lg-rStar"><stop offset="0" stop-color="#fff6dd" stop-opacity=".55"/><stop offset="1" stop-color="#fff6dd" stop-opacity="0"/></radialGradient><radialGradient id="lg-rNova"><stop offset="0" stop-color="#fff2c8" stop-opacity=".95"/><stop offset=".22" stop-color="#f5d892" stop-opacity=".55"/><stop offset=".55" stop-color="#e2b65a" stop-opacity=".16"/><stop offset="1" stop-color="#e2b65a" stop-opacity="0"/></radialGradient><radialGradient id="lg-rSky" cx=".32" cy=".2" r="1"><stop offset="0" stop-color="#2d3a82"/><stop offset=".5" stop-color="#121a48"/><stop offset="1" stop-color="#060918"/></radialGradient><path id="lg-spk" d="M0 0L-.6-.7L0-13L.6-.7Z"/></defs><polyline points="16,59 34,21 50,51 67,31 84,65" fill="none" stroke="url(#lg-gF)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16.00" cy="59.00" r="5.60" fill="url(#lg-gL)"/><circle cx="34.00" cy="21.00" r="5.60" fill="url(#lg-gL)"/><circle cx="50.00" cy="51.00" r="5.60" fill="url(#lg-gL)"/><circle cx="67.00" cy="31.00" r="5.60" fill="url(#lg-gL)"/><circle cx="84.00" cy="65.00" r="5.60" fill="url(#lg-gL)"/><circle cx="26.00" cy="79.00" r="15.00" fill="url(#lg-rNova)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="1" transform="translate(26 79) rotate(0) scale(3.45 1.44)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="1" transform="translate(26 79) rotate(180) scale(3.45 1.44)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="0.9" transform="translate(26 79) rotate(60) scale(2.40 1.00)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="0.9" transform="translate(26 79) rotate(120) scale(2.40 1.00)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="0.9" transform="translate(26 79) rotate(240) scale(2.40 1.00)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="0.9" transform="translate(26 79) rotate(300) scale(2.40 1.00)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="0.6" transform="translate(26 79) rotate(90) scale(1.26 0.53)"/><use href="#lg-spk" fill="url(#lg-gSpk)" opacity="0.6" transform="translate(26 79) rotate(270) scale(1.26 0.53)"/><circle cx="26.00" cy="79.00" r="6.20" fill="#fffdf6"/><circle cx="26.00" cy="79.00" r="6.20" fill="none" stroke="#e2b65a" stroke-width="1.1"/></symbol>
-  <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></symbol>
-  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4z"/></symbol>
-  <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
-  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.87.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zm-1.29 19.5h2.04L6.49 3.24H4.3z"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
-  <symbol id="i-device" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18h2"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-  <symbol id="i-gem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6.5 3.5h11L22 9.5 12 21 2 9.5z"/><path d="M2 9.5h20M12 21 8.5 9.5 12 3.5l3.5 6z"/></symbol>
-  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13 2.5 4.5 14H11l-1 7.5L18.5 10H12z"/></symbol>
-  <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3M16.5 6.5l3 3M14 9l2 2"/></symbol>
-  <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
-  <symbol id="i-wifi-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.6 16.4a5 5 0 0 1 6.5-.5"/><path d="M5.2 12.9a10 10 0 0 1 4.6-2.6"/><path d="M14.5 10.4a10 10 0 0 1 4.3 2.5"/><path d="M2 9a15 15 0 0 1 4.4-2.8"/><path d="M10.8 5.1A15 15 0 0 1 22 9"/><path d="M12 20h.01"/></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
-</svg>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MBS Nova Studio">
+<meta property="og:url" content="https://mbsnovastudio.com/jewelia/">
+<meta property="og:title" content="Jewelia: Jewel Match Puzzle">
+<meta property="og:description" content="Match royal jewels, rescue the keys and uncover the palace's secrets. Free on Google Play and the App Store.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:image" content="https://mbsnovastudio.com/assets/img/jewelia-feature.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Jewelia",
+  "url": "https://mbsnovastudio.com/jewelia/",
+  "image": "https://mbsnovastudio.com/assets/img/jewelia-icon.webp",
+  "operatingSystem": "Android, iOS",
+  "applicationCategory": "GameApplication",
+  "applicationSubCategory": "Puzzle",
+  "inLanguage": ["en", "tr", "de", "es", "fr", "it", "pt-BR", "id", "ja", "ko", "zh-TW"],
+  "installUrl": ["https://play.google.com/store/apps/details?id=com.mbsgames.jewelia", "https://apps.apple.com/app/id6833560104"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Organization", "name": "MBS Nova Studio", "url": "https://mbsnovastudio.com/" }
+}
+</script>
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-latin-opsz-wght.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" as="image" href="/assets/img/home/jewelia-m.webp" media="(max-width:760px)" fetchpriority="high"><link rel="preload" as="image" href="/assets/img/home/jewelia.webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="stylesheet" href="/assets/css/home.css?v=1"><link rel="stylesheet" href="/assets/css/oyun.css?v=1"></head><body class="oy" style="--n:#121a4a;--a:#ffd77a;--sb:url(/assets/img/home/jewelia.webp);--sm:url(/assets/img/home/jewelia-m.webp);--ph:url(/assets/video/jewelia/g-roket.jpg)">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></symbol><symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V22h3.4z"/></symbol><symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.87.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93zm-1.29 19.5h2.04L6.49 3.24H4.3z"/></symbol></svg><a class="sk" href="#ana"><span lang="en">Skip to content</span><span lang="tr">İçeriğe geç</span></a><header><div class="w"><a class="br" href="/"><img src="/favicon.svg" alt=""><span>MBS NOVA<small>STUDIO</small></span></a><nav id="nv"><a href="/#apps"><span lang="en">Games</span><span lang="tr">Oyunlar</span></a><a href="/#kasa">MBS Kasa</a><a href="/news/"><span lang="en">News</span><span lang="tr">Haberler</span></a><a href="/#contact"><span lang="en">Contact</span><span lang="tr">İletişim</span></a></nav><button class="ic" id="lg" type="button"><span lang="en">TR</span><span lang="tr">EN</span></button><button class="ic mn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nv" id="mb">≡</button></div></header>
+<main id="ana">
+<div class="gr0"><div class="sah"></div><div class="w"><div class="bas"><a class="ger" href="/#apps"><span lang="en">All games</span><span lang="tr">Bütün oyunlar</span></a><h1>Jewelia</h1><p class="ne"><span lang="en">The match-3 puzzle that brings a moonlit palace back to life.</span><span lang="tr">Ay ışığındaki sarayı yeniden canlandıran eşleştirme bulmacası.</span></p><div class="st"><a class="bd" href="https://play.google.com/store/apps/details?id=com.mbsgames.jewelia" data-s="play"><img lang="en" src="/assets/img/google-play-en.png" alt="Get Jewelia on Google Play" height="54"><img lang="tr" src="/assets/img/google-play-tr.png" alt="Jewelia: Google Play'den alın" height="54"></a><a class="bd" href="https://apps.apple.com/app/id6833560104" data-s="app"><img lang="en" src="/assets/img/app-store-en.svg" alt="Download Jewelia on the App Store" height="54"><img lang="tr" src="/assets/img/app-store-tr.svg" alt="Jewelia: App Store'dan indirin" height="54"></a></div><p class="uc"><span lang="en">Free, plays offline, no lives, no waiting</span><span lang="tr">Ücretsiz, internetsiz; can yok, bekleme yok</span></p></div>
+<div class="kl"><video muted loop playsinline autoplay preload="metadata" poster="/assets/video/jewelia/hamle.jpg" src="/assets/video/jewelia/hamle.mp4" aria-hidden="true"></video><button class="ps" type="button" aria-label="Pause"><span></span></button></div></div></div>
 
-<a class="skip-link" href="#main"><span lang="tr">İçeriğe geç</span><span lang="en">Skip to content</span></a>
+<section class="sr"><div class="w"><div class="sb"><h2><span lang="en">Wake the sleeping palace</span><span lang="tr">Uyuyan sarayı uyandırın</span></h2><p class="gi"><span lang="en">Stars you win restore the palace, piece by piece. Drag across a room to see it change.</span><span lang="tr">Kazandığınız yıldızlar sarayı parça parça onarır. Değişimi görmek için odanın üzerinde sürükleyin.</span></p></div>
+<div class="sec" role="group" data-en="Palace rooms" data-tr="Saray odaları"><button type="button" data-k="taht" aria-pressed="true"><span lang="en">Throne Hall</span><span lang="tr">Taht Salonu</span></button><button type="button" data-k="bahce" aria-pressed="false"><span lang="en">Garden</span><span lang="tr">Bahçe</span></button><button type="button" data-k="kutup" aria-pressed="false"><span lang="en">Library</span><span lang="tr">Kütüphane</span></button></div>
+<div class="od"><figure class="oda on" data-k="taht" style="--p:50"><div class="ks"><img src="/assets/img/jewelia/taht-o.webp" srcset="/assets/img/jewelia/taht-o-600.webp 600w, /assets/img/jewelia/taht-o.webp 800w" sizes="(max-width:760px) 90vw, 390px" alt="" width="800" height="1200" loading="lazy" draggable="false"><img class="yk" src="/assets/img/jewelia/taht-y.webp" srcset="/assets/img/jewelia/taht-y-600.webp 600w, /assets/img/jewelia/taht-y.webp 800w" sizes="(max-width:760px) 90vw, 390px" alt="" width="800" height="1200" loading="lazy" draggable="false"><i class="cz"></i></div><input type="range" min="0" max="100" value="50" data-en="Throne Hall: restored part" data-tr="Taht Salonu: onarılan bölüm"><figcaption><span lang="en">Throne Hall</span><span lang="tr">Taht Salonu</span></figcaption></figure><figure class="oda" data-k="bahce" style="--p:50"><div class="ks"><img src="/assets/img/jewelia/bahce-o.webp" srcset="/assets/img/jewelia/bahce-o-600.webp 600w, /assets/img/jewelia/bahce-o.webp 800w" sizes="(max-width:760px) 90vw, 390px" alt="" width="800" height="1200" loading="lazy" draggable="false"><img class="yk" src="/assets/img/jewelia/bahce-y.webp" srcset="/assets/img/jewelia/bahce-y-600.webp 600w, /assets/img/jewelia/bahce-y.webp 800w" sizes="(max-width:760px) 90vw, 390px" alt="" width="800" height="1200" loading="lazy" draggable="false"><i class="cz"></i></div><input type="range" min="0" max="100" value="50" data-en="Royal Garden: restored part" data-tr="Kraliyet Bahçesi: onarılan bölüm"><figcaption><span lang="en">Royal Garden</span><span lang="tr">Kraliyet Bahçesi</span></figcaption></figure><figure class="oda" data-k="kutup" style="--p:50"><div class="ks"><img src="/assets/img/jewelia/kutup-o.webp" srcset="/assets/img/jewelia/kutup-o-600.webp 600w, /assets/img/jewelia/kutup-o.webp 800w" sizes="(max-width:760px) 90vw, 390px" alt="" width="800" height="1200" loading="lazy" draggable="false"><img class="yk" src="/assets/img/jewelia/kutup-y.webp" srcset="/assets/img/jewelia/kutup-y-600.webp 600w, /assets/img/jewelia/kutup-y.webp 800w" sizes="(max-width:760px) 90vw, 390px" alt="" width="800" height="1200" loading="lazy" draggable="false"><i class="cz"></i></div><input type="range" min="0" max="100" value="50" data-en="Royal Library: restored part" data-tr="Kütüphane: onarılan bölüm"><figcaption><span lang="en">Royal Library</span><span lang="tr">Kütüphane</span></figcaption></figure></div></div></section>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="/">
-      <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
-      <span class="brand-name">MBS Nova <small>STUDIO</small></span>
-    </a>
-    <nav class="nav" id="site-nav" aria-label="Menü / Menu">
-      <a href="/#apps" aria-current="page"><span lang="tr">Ürünler</span><span lang="en">Products</span></a>
-      <a href="/#studio"><span lang="tr">Stüdyo</span><span lang="en">Studio</span></a>
-      <a href="/news/"><span lang="tr">Haberler</span><span lang="en">News</span></a>
-      <a href="/#contact"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
-    </nav>
-    <div class="lang-switch" role="group" aria-label="Dil / Language">
-      <button type="button" data-set-lang="en" aria-pressed="true" title="English">EN</button>
-      <button type="button" data-set-lang="tr" aria-pressed="false" title="Türkçe">TR</button>
-    </div>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menü / Menu">
-      <svg class="icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
-      <svg class="icon-close" aria-hidden="true"><use href="#i-close"/></svg>
-    </button>
-  </div>
-</header>
+<section class="hm"><div class="w"><div class="hv"><video muted playsinline preload="none" data-poster="/assets/video/jewelia/g-roket.jpg" data-src="/assets/video/jewelia/g-roket.mp4" aria-hidden="true"></video><button class="ps" type="button" aria-label="Pause"><span></span></button></div><div class="hy"><h2><span lang="en">Big power-ups, bigger chains</span><span lang="tr">Büyük güçler, büyük zincirler</span></h2><p class="gi"><span lang="en">Match four or more to make a power-up, then combine them for spectacular combos.</span><span lang="tr">Dört ya da daha fazlasını eşleştirip güçlendirici yapın, sonra birleştirip muhteşem kombolar kurun.</span></p><ul class="gc"><li><button type="button" data-g="roket" aria-pressed="true"><img src="/assets/img/jewelia/roket.webp" alt="" width="84" height="84" loading="lazy"><span><b><span lang="en">Rocket</span><span lang="tr">Roket</span></b><small><span lang="en">Clears a whole line</span><span lang="tr">Bütün bir sırayı temizler</span></small></span></button></li><li><button type="button" data-g="bomba" aria-pressed="false"><img src="/assets/img/jewelia/bomba.webp" alt="" width="84" height="84" loading="lazy"><span><b><span lang="en">Bomb</span><span lang="tr">Bomba</span></b><small><span lang="en">Blasts everything around it</span><span lang="tr">Çevresindeki her şeyi patlatır</span></small></span></button></li><li><button type="button" data-g="kure" aria-pressed="false"><img src="/assets/img/jewelia/kure.webp" alt="" width="84" height="84" loading="lazy"><span><b><span lang="en">Rainbow orb</span><span lang="tr">Gökkuşağı küresi</span></b><small><span lang="en">Clears every jewel of one color</span><span lang="tr">Bir rengin bütün taşlarını temizler</span></small></span></button></li><li><button type="button" data-g="kelebek" aria-pressed="false"><img src="/assets/img/jewelia/kelebek.webp" alt="" width="84" height="84" loading="lazy"><span><b><span lang="en">Butterfly</span><span lang="tr">Kelebek</span></b><small><span lang="en">Clears a plus shape, then flies to a target</span><span lang="tr">Artı biçiminde temizler, sonra bir hedefe uçar</span></small></span></button></li></ul></div></div></section>
 
-<main id="main">
+<section class="ek"><div class="w"><div class="eb"><h2><span lang="en">More to discover inside</span><span lang="tr">İçeride daha fazlası var</span></h2><p class="gi"><span lang="en">Tricky obstacles, golden keys to free, a workshop full of royal jewelry and daily rewards. Stuck? Reach for a Hammer or a Shuffle.</span><span lang="tr">Zorlu engeller, kurtarılacak altın anahtarlar, kraliyet takılarıyla dolu bir atölye ve günlük ödüller. Takılırsanız Çekiç ya da Karıştır yardıma gelir.</span></p></div><div class="es" tabindex="0" role="region" aria-label="Jewelia"><figure><img lang="en" src="/assets/img/jewelia/en-3.webp" alt="Craft jewelry in the workshop" width="540" height="960" loading="lazy"><img lang="tr" src="/assets/img/jewelia/tr-3.webp" alt="Atölyede kraliyet takıları yapın" width="540" height="960" loading="lazy"><figcaption><span lang="en">Craft jewelry in the workshop</span><span lang="tr">Atölyede kraliyet takıları yapın</span></figcaption></figure><figure><img lang="en" src="/assets/img/jewelia/en-4.webp" alt="Break ice and chains" width="540" height="960" loading="lazy"><img lang="tr" src="/assets/img/jewelia/tr-4.webp" alt="Buzları ve zincirleri kırın" width="540" height="960" loading="lazy"><figcaption><span lang="en">Break ice and chains</span><span lang="tr">Buzları ve zincirleri kırın</span></figcaption></figure><figure><img lang="en" src="/assets/img/jewelia/en-5.webp" alt="Bring golden keys to their locks" width="540" height="960" loading="lazy"><img lang="tr" src="/assets/img/jewelia/tr-5.webp" alt="Altın anahtarları kilitlerine indirin" width="540" height="960" loading="lazy"><figcaption><span lang="en">Bring golden keys to their locks</span><span lang="tr">Altın anahtarları kilitlerine indirin</span></figcaption></figure></div></div></section>
 
-  <section class="p-hero">
-    <div class="bg" style="background-image:url(/assets/img/jewelia-feature.webp)" aria-hidden="true"></div>
-    <div class="wrap p-hero-grid">
-      <div>
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="/"><span lang="tr">Ana sayfa</span><span lang="en">Home</span></a> / <a href="/#apps"><span lang="tr">Ürünler</span><span lang="en">Products</span></a> / Jewelia
-        </nav>
-        <div class="p-title">
-          <img class="app-icon" src="/assets/img/jewelia-icon.webp" alt="Jewelia" width="96" height="96">
-          <div>
-            <h1>Jewelia</h1>
-            <p><span lang="tr">Mücevher Eşleştirme Bulmacası</span><span lang="en">Jewel Match Puzzle</span></p>
-          </div>
-        </div>
-        <p class="lead" lang="tr">Ay ışığındaki saraya adım atın ve sırlarını her parlak hamlede biraz daha keşfedin.</p>
-        <p class="lead" lang="en">Step into a moonlit palace and uncover its secrets, one sparkling move at a time.</p>
-        <div class="chips" lang="tr">
-          <span class="chip">Bulmaca</span><span class="chip">Ücretsiz</span><span class="chip">Elle ayarlanmış seviyeler</span><span class="chip">İnternetsiz oynanır</span><span class="chip">11 dil</span>
-        </div>
-        <div class="chips" lang="en">
-          <span class="chip">Puzzle</span><span class="chip">Free</span><span class="chip">Hand-tuned levels</span><span class="chip">Plays offline</span><span class="chip">11 languages</span>
-        </div>
-        <div class="p-actions">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mbsgames.jewelia">
-            <img lang="tr" src="/assets/img/google-play-tr.png" alt="Jewelia'yı Google Play'den indirin" width="175" height="52">
-            <img lang="en" src="/assets/img/google-play-en.png" alt="Get Jewelia on Google Play" width="175" height="52">
-          </a>
-          <a class="play-badge" href="https://apps.apple.com/app/id6833560104">
-            <img lang="tr" src="/assets/img/app-store-tr.svg" alt="Jewelia'yı App Store'dan indirin" width="197" height="52">
-            <img lang="en" src="/assets/img/app-store-en.svg" alt="Download Jewelia on the App Store" width="156" height="52">
-          </a>
-          <a class="muted-link" href="/jewelia-privacy/"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a>
-        </div>
-      </div>
-      <div class="p-hero-visual" aria-hidden="true">
-        <div class="phone">
-          <div class="shot shot-jewelia"></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="bl"><div class="w"><div class="kr"><div><h2><span lang="en">Good to know</span><span lang="tr">Bilmeniz gerekenler</span></h2><p><span lang="en">Try any level as often as you like. New chapters keep arriving with updates.</span><span lang="tr">Her seviyeyi istediğiniz kadar deneyin. Güncellemelerle yeni bölümler geliyor.</span></p><p class="mo"><a href="/jewelia-privacy/"><span lang="en">Privacy policy</span><span lang="tr">Gizlilik politikası</span></a> · <a href="mailto:info@mbsnovastudio.com?subject=Jewelia"><span lang="en">Get support</span><span lang="tr">Destek alın</span></a></p></div><dl><div><dt><span lang="en">Price</span><span lang="tr">Fiyat</span></dt><dd><span lang="en">Free, with ads and optional purchases</span><span lang="tr">Ücretsiz; reklam ve isteğe bağlı satın alma içerir</span></dd></div><div><dt><span lang="en">Internet</span><span lang="tr">İnternet</span></dt><dd><span lang="en">Not needed to play</span><span lang="tr">Oynamak için gerekmez</span></dd></div><div><dt><span lang="en">Devices</span><span lang="tr">Cihazlar</span></dt><dd><span lang="en">Android and iOS</span><span lang="tr">Android ve iOS</span></dd></div><div><dt><span lang="en">Languages</span><span lang="tr">Diller</span></dt><dd><span lang="en">English, Turkish, German, Spanish, French, Italian, Portuguese (Brazil), Indonesian, Japanese, Korean, Traditional Chinese</span><span lang="tr">Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce (Brezilya), Endonezce, Japonca, Korece, Geleneksel Çince</span></dd></div></dl></div></div></section>
 
-  <section class="section" aria-labelledby="shots">
-    <div class="wrap">
-      <div class="head-row reveal">
-        <div class="section-head">
-          <p class="kicker"><span lang="tr">Ekran görüntüleri</span><span lang="en">Screenshots</span></p>
-          <h2 id="shots"><span lang="tr">Saraydan kareler</span><span lang="en">A look inside the palace</span></h2>
-        </div>
-        <div class="gallery-nav" data-gallery="gallery">
-          <button type="button" data-dir="-1" aria-label="Önceki / Previous"><svg aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
-          <button type="button" data-dir="1" aria-label="Sonraki / Next"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
-        </div>
-      </div>
-      <div class="gallery" id="gallery" role="region" tabindex="0" aria-label="Jewelia">
-        <figure><div class="phone"><img lang="tr" src="/assets/img/jewelia/tr-0.webp" alt="Göz alıcı taşları eşleştirin" width="540" height="960" loading="lazy"><img lang="en" src="/assets/img/jewelia/en-0.webp" alt="Match dazzling jewels" width="540" height="960" loading="lazy"></div><figcaption><span lang="tr">Göz alıcı taşları eşleştirin</span><span lang="en">Match dazzling jewels</span></figcaption></figure>
-        <figure><div class="phone"><img lang="tr" src="/assets/img/jewelia/tr-1.webp" alt="Kaleyi yeniden kurun" width="540" height="960" loading="lazy"><img lang="en" src="/assets/img/jewelia/en-1.webp" alt="Restore the castle" width="540" height="960" loading="lazy"></div><figcaption><span lang="tr">Kaleyi yeniden kurun</span><span lang="en">Restore the castle</span></figcaption></figure>
-        <figure><div class="phone"><img lang="tr" src="/assets/img/jewelia/tr-2.webp" alt="Güçlü kombolar yaratın" width="540" height="960" loading="lazy"><img lang="en" src="/assets/img/jewelia/en-2.webp" alt="Unleash powerful combos" width="540" height="960" loading="lazy"></div><figcaption><span lang="tr">Güçlü kombolar yaratın</span><span lang="en">Unleash powerful combos</span></figcaption></figure>
-        <figure><div class="phone"><img lang="tr" src="/assets/img/jewelia/tr-3.webp" alt="Kraliyet takıları yapın" width="540" height="960" loading="lazy"><img lang="en" src="/assets/img/jewelia/en-3.webp" alt="Craft royal jewelry" width="540" height="960" loading="lazy"></div><figcaption><span lang="tr">Kraliyet takıları yapın</span><span lang="en">Craft royal jewelry</span></figcaption></figure>
-        <figure><div class="phone"><img lang="tr" src="/assets/img/jewelia/tr-4.webp" alt="Buzları ve zincirleri kırın" width="540" height="960" loading="lazy"><img lang="en" src="/assets/img/jewelia/en-4.webp" alt="Break ice and chains" width="540" height="960" loading="lazy"></div><figcaption><span lang="tr">Buzları ve zincirleri kırın</span><span lang="en">Break ice and chains</span></figcaption></figure>
-        <figure><div class="phone"><img lang="tr" src="/assets/img/jewelia/tr-5.webp" alt="Anahtarları kurtarın" width="540" height="960" loading="lazy"><img lang="en" src="/assets/img/jewelia/en-5.webp" alt="Free the keys" width="540" height="960" loading="lazy"></div><figcaption><span lang="tr">Anahtarları kurtarın</span><span lang="en">Free the keys</span></figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="features" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker"><span lang="tr">Özellikler</span><span lang="en">Features</span></p>
-        <h2 id="features"><span lang="tr">Kraliyet dokunuşlu bir bulmaca</span><span lang="en">A puzzle with a royal touch</span></h2>
-        <p lang="tr">Mücevherlerin yerini değiştirin, üç ya da daha fazlasını eşleştirin ve hamleleriniz bitmeden her seviyenin hedeflerini tamamlayın.</p>
-        <p lang="en">Swap jewels, match three or more, and complete each level's goals before you run out of moves.</p>
-      </div>
-      <div class="features">
-        <div class="feature reveal">
-          <div class="value-icon"><svg aria-hidden="true"><use href="#i-gem"/></svg></div>
-          <h3><span lang="tr">Özenli seviyeler</span><span lang="en">Hand-tuned levels</span></h3>
-          <p lang="tr">Her seviye elle ayarlanır; güncellemelerle yeni bölümler eklenmeye devam eder.</p>
-          <p lang="en">Every level is tuned by hand, and new chapters keep arriving with updates.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="value-icon"><svg aria-hidden="true"><use href="#i-bolt"/></svg></div>
-          <h3><span lang="tr">Kraliyet güçlendiricileri</span><span lang="en">Royal power-ups</span></h3>
-          <p lang="tr">Roket bir sırayı, bomba bir alanı, gökkuşağı küresi bir rengi temizler. Birleştirin, muhteşem kombolar yapın.</p>
-          <p lang="en">Rockets clear a line, bombs blast an area and the rainbow orb clears a colour. Combine them for spectacular combos.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="value-icon"><svg aria-hidden="true"><use href="#i-key"/></svg></div>
-          <h3><span lang="tr">Anahtarlar ve engeller</span><span lang="en">Keys and blockers</span></h3>
-          <p lang="tr">Buzu kırın, tahta sandıkları parçalayın, zincirli taşları kurtarın ve altın anahtarları kilitlerine indirin.</p>
-          <p lang="en">Break ice, crack wooden crates, free chained gems and bring the golden keys down to their locks.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="value-icon"><svg aria-hidden="true"><use href="#i-trophy"/></svg></div>
-          <h3><span lang="tr">Çok zor seviyeler</span><span lang="en">Super hard levels</span></h3>
-          <p lang="tr">Yol boyunca karşınıza çıkan, üç kat yıldız altını veren meydan okumalar. Seviye başına üç yıldıza kadar kazanın.</p>
-          <p lang="en">Super hard challenges along the way, with triple star coins. Earn up to three stars on every level.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="value-icon"><svg aria-hidden="true"><use href="#i-wifi-off"/></svg></div>
-          <h3><span lang="tr">İnternetsiz oyun</span><span lang="en">Play offline</span></h3>
-          <p lang="tr">İnternet bağlantısı gerekmez; yolda, uçakta, her yerde oynayın.</p>
-          <p lang="en">No internet connection needed: on the go, on a plane, anywhere.</p>
-        </div>
-        <div class="feature reveal">
-          <div class="value-icon"><svg aria-hidden="true"><use href="#i-gift"/></svg></div>
-          <h3><span lang="tr">Kendi temponuzda</span><span lang="en">At your own pace</span></h3>
-          <p lang="tr">Çekiç ve Karıştır güçlendiricileri, günlük ödüller. Can yok: her seviyeyi istediğiniz kadar deneyin.</p>
-          <p lang="en">Hammer and Shuffle boosters and daily rewards. No lives: try any level as often as you like.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="about" style="padding-top:0">
-    <div class="wrap">
-      <div class="split">
-        <div class="panel reveal">
-          <h2 id="about"><span lang="tr">Oyun hakkında</span><span lang="en">About the game</span></h2>
-          <p lang="tr">Jewelia, kraliyet dokunuşlu, rahatlatıcı bir 3'lü eşleştirme bulmacası. Kısa oturumlar, keyifli kaskadlar ve sakin bir saray atmosferiyle sessiz bir mola için tasarlandı.</p>
-          <p lang="en">Jewelia is a relaxing match-3 puzzle with a royal touch. Short sessions, satisfying cascades and a calm palace atmosphere make it the perfect quiet break.</p>
-          <p lang="tr">Oyun ücretsizdir; reklam ve isteğe bağlı uygulama içi satın almalar içerir. Oyun cihazınızın dilinde açılır: İngilizce, Türkçe, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce (Brezilya), Endonezce, Japonca, Korece ya da Geleneksel Çince.</p>
-          <p lang="en">The game is free to play, with ads and optional in-app purchases. It opens in your device language: English, Turkish, German, Spanish, French, Italian, Portuguese (Brazil), Indonesian, Japanese, Korean or Traditional Chinese.</p>
-        </div>
-        <div class="panel reveal">
-          <h2><span lang="tr">Bilgiler</span><span lang="en">Details</span></h2>
-          <dl class="facts">
-            <div><dt><span lang="tr">Geliştirici</span><span lang="en">Developer</span></dt><dd>MBS Nova Studio</dd></div>
-            <div><dt><span lang="tr">Tür</span><span lang="en">Genre</span></dt><dd><span lang="tr">Bulmaca · 3'lü eşleştirme</span><span lang="en">Puzzle · Match-3</span></dd></div>
-            <div><dt><span lang="tr">Fiyat</span><span lang="en">Price</span></dt><dd><span lang="tr">Ücretsiz · reklam ve uygulama içi satın alma içerir</span><span lang="en">Free · contains ads and in-app purchases</span></dd></div>
-            <div><dt>Platform</dt><dd><span lang="tr">Android (Google Play) · iOS (App Store)</span><span lang="en">Android (Google Play) · iOS (App Store)</span></dd></div>
-            <div><dt><span lang="tr">Dil</span><span lang="en">Languages</span></dt><dd><span lang="tr">İngilizce, Türkçe, Almanca, İspanyolca, Fransızca, İtalyanca, Portekizce (Brezilya), Endonezce, Japonca, Korece, Geleneksel Çince</span><span lang="en">English, Turkish, German, Spanish, French, Italian, Portuguese (Brazil), Indonesian, Japanese, Korean, Traditional Chinese</span></dd></div>
-            <div><dt><span lang="tr">İnternet</span><span lang="en">Internet</span></dt><dd><span lang="tr">Gerekmez</span><span lang="en">Not required</span></dd></div>
-            <div><dt><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></dt><dd><a href="/jewelia-privacy/"><span lang="tr">Gizlilik politikası</span><span lang="en">Privacy policy</span></a></dd></div>
-            <div><dt><span lang="tr">Destek</span><span lang="en">Support</span></dt><dd><a href="mailto:info@mbsnovastudio.com?subject=Jewelia">info@mbsnovastudio.com</a></dd></div>
-          </dl>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="cta-band reveal">
-        <div class="cta-left">
-          <img class="app-icon" src="/assets/img/jewelia-icon.webp" alt="" width="72" height="72" loading="lazy">
-          <div>
-            <h2><span lang="tr">Saraya adım atmaya hazır mısınız?</span><span lang="en">Ready to enter the palace?</span></h2>
-            <p><span lang="tr">Jewelia ücretsiz: Google Play'de ve App Store'da.</span><span lang="en">Jewelia is free on Google Play and the App Store.</span></p>
-          </div>
-        </div>
-        <div class="p-actions">
-          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.mbsgames.jewelia">
-            <img lang="tr" src="/assets/img/google-play-tr.png" alt="Jewelia'yı Google Play'den indirin" width="175" height="52" loading="lazy">
-            <img lang="en" src="/assets/img/google-play-en.png" alt="Get Jewelia on Google Play" width="175" height="52" loading="lazy">
-          </a>
-          <a class="play-badge" href="https://apps.apple.com/app/id6833560104">
-            <img lang="tr" src="/assets/img/app-store-tr.svg" alt="Jewelia'yı App Store'dan indirin" width="197" height="52" loading="lazy">
-            <img lang="en" src="/assets/img/app-store-en.svg" alt="Download Jewelia on the App Store" width="156" height="52" loading="lazy">
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-about">
-        <a class="brand" href="/">
-          <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
-          <span class="brand-name">MBS Nova <small>STUDIO</small></span>
-        </a>
-        <p lang="tr">Özenle tasarlanmış mobil oyunlar ve uygulamalar.</p>
-        <p lang="en">Thoughtfully crafted mobile games and apps.</p>
-        <ul class="social">
-          <li><a href="https://www.instagram.com/mbsnovastudio/" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
-          <li><a href="https://www.facebook.com/profile.php?id=61596714814635" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
-          <li><a href="https://www.tiktok.com/@mbsnovastudio" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
-          <li><a href="https://www.youtube.com/@mbsnovastudio" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
-          <li><a href="https://x.com/MBSNovaStudio" aria-label="X"><svg aria-hidden="true"><use href="#i-x"/></svg></a></li>
-        </ul>
-      </div>
-      <div>
-        <h2><span lang="tr">Ürünler</span><span lang="en">Products</span></h2>
-        <ul>
-          <li><a href="/jewelia/">Jewelia</a></li>
-          <li><a href="/jarlings/">Jarlings</a></li>
-          <li><a href="/puffy-pals/">Puffy Pals</a></li>
-          <li><a href="/shot-happens/">Shot Happens</a></li>
-          <li><a href="/nookworks/">Nookworks</a></li>
-          <li><a href="/snoutlings/">Snoutlings</a></li>
-          <li><a href="/pilaro/">Pilaro</a></li>
-          <li><a href="/kasa/">MBS Kasa</a></li>
-          <li><a href="https://play.google.com/store/apps/developer?id=MBS+Nova+Studio"><span lang="tr">Google Play sayfamız</span><span lang="en">Our Google Play page</span></a></li>
-        </ul>
-      </div>
-      <div>
-        <h2><span lang="tr">Yasal</span><span lang="en">Legal</span></h2>
-        <ul>
-          <li><a href="/jewelia-privacy/"><span lang="tr">Jewelia gizlilik politikası</span><span lang="en">Jewelia privacy policy</span></a></li>
-          <li><a href="/jarlings-privacy/"><span lang="tr">Jarlings gizlilik politikası</span><span lang="en">Jarlings privacy policy</span></a></li>
-          <li><a href="/puffy-pals-privacy/"><span lang="tr">Puffy Pals gizlilik politikası</span><span lang="en">Puffy Pals privacy policy</span></a></li>
-          <li><a href="/shot-happens-privacy/"><span lang="tr">Shot Happens gizlilik politikası</span><span lang="en">Shot Happens privacy policy</span></a></li>
-          <li><a href="/shot-happens-terms/"><span lang="tr">Shot Happens kullanım koşulları</span><span lang="en">Shot Happens terms of use</span></a></li>
-          <li><a href="/nookworks-privacy/"><span lang="tr">Nookworks gizlilik politikası</span><span lang="en">Nookworks privacy policy</span></a></li>
-          <li><a href="/snoutlings-privacy/"><span lang="tr">Snoutlings gizlilik politikası</span><span lang="en">Snoutlings privacy policy</span></a></li>
-          <li><a href="/pilaro-privacy/"><span lang="tr">Pilaro gizlilik politikası</span><span lang="en">Pilaro privacy policy</span></a></li>
-          <li><a href="https://mbs-kasa.mbsnova.workers.dev/privacy"><span lang="tr">MBS Kasa gizlilik politikası</span><span lang="en">MBS Kasa privacy policy</span></a></li>
-        </ul>
-      </div>
-      <div>
-        <h2><span lang="tr">İletişim</span><span lang="en">Contact</span></h2>
-        <ul>
-          <li><a href="mailto:info@mbsnovastudio.com">info@mbsnovastudio.com</a></li>
-          <li><a href="/news/"><span lang="tr">Haberler</span><span lang="en">News</span></a></li>
-          <li><a href="/press/"><span lang="tr">Basın kiti</span><span lang="en">Press kit</span></a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2026 MBS Nova Studio · MBS Global İnşaat Danışmanlık Sanayi ve Ticaret Ltd. Şti.</p>
-      <p lang="tr">Google Play ve Google Play logosu Google LLC'nin, Apple, Apple logosu ve App Store ise Apple Inc.'in ABD'de ve diğer ülkelerde tescilli markalarıdır. · Bu site çerez kullanmaz.</p>
-      <p lang="en">Google Play and the Google Play logo are trademarks of Google LLC. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. · This site uses no cookies.</p>
-    </div>
-  </div>
-</footer>
-</body>
-</html>
+<section class="yz"><div class="w"><div class="ys"><h2><span lang="en">Step into the palace</span><span lang="tr">Saraya adım atın</span></h2><div class="st"><a class="bd" href="https://play.google.com/store/apps/details?id=com.mbsgames.jewelia" data-s="play"><img lang="en" src="/assets/img/google-play-en.png" alt="Get Jewelia on Google Play" height="54"><img lang="tr" src="/assets/img/google-play-tr.png" alt="Jewelia: Google Play'den alın" height="54"></a><a class="bd" href="https://apps.apple.com/app/id6833560104" data-s="app"><img lang="en" src="/assets/img/app-store-en.svg" alt="Download Jewelia on the App Store" height="54"><img lang="tr" src="/assets/img/app-store-tr.svg" alt="Jewelia: App Store'dan indirin" height="54"></a></div></div><div class="yk2"><h2><span lang="en">Or follow another star</span><span lang="tr">Ya da başka bir yıldızı izleyin</span></h2><div class="yg"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M8 66 L29 20 L50 58 L71 30 L92 72"/></svg><a class="yl" href="/jarlings/" style="left:8%;top:66%"><span><img src="/assets/img/home/jarlings-k.webp" alt="" loading="lazy" style="object-position:70% 78%"></span><b>Jarlings</b></a><a class="yl" href="/pilaro/" style="left:29%;top:20%"><span><img src="/assets/img/home/pilaro-k.webp" alt="" loading="lazy" style="object-position:50% 60%"></span><b>Pilaro</b></a><a class="yl su" href="/jewelia/" style="left:50%;top:58%" aria-current=page><span><img src="/assets/img/home/jewelia-k.webp" alt="" loading="lazy" style="object-position:50% 62%"></span><b>Jewelia</b></a><a class="yl" href="/snoutlings/" style="left:71%;top:30%"><span><img src="/assets/img/home/snoutlings-k.webp" alt="" loading="lazy" style="object-position:50% 45%"></span><b>Snoutlings</b></a><a class="yl" href="/puffy-pals/" style="left:92%;top:72%"><span><img src="/assets/img/home/puffy-k.webp" alt="" loading="lazy" style="object-position:50% 50%"></span><b>Puffy Pals</b></a></div></div></div></section>
+</main><footer><div class="w"><div class="fg">
+<div><a class="br" href="/"><img src="/favicon.svg" alt="" width="34" height="34"><span>MBS NOVA<small>STUDIO</small></span></a><div class="so"><a href="https://www.instagram.com/mbsnovastudio/" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596714814635" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg></a><a href="https://www.tiktok.com/@mbsnovastudio" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a><a href="https://www.youtube.com/@mbsnovastudio" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a><a href="https://x.com/MBSNovaStudio" aria-label="X"><svg aria-hidden="true"><use href="#i-x"/></svg></a></div></div>
+<div><h2><span lang="en">Games and apps</span><span lang="tr">Oyunlar ve uygulamalar</span></h2><ul>
+<li><a href="/jewelia/">Jewelia</a></li>
+<li><a href="/jarlings/">Jarlings</a></li>
+<li><a href="/puffy-pals/">Puffy Pals</a></li>
+<li><a href="/shot-happens/">Shot Happens</a></li>
+<li><a href="/nookworks/">Nookworks</a></li>
+<li><a href="/snoutlings/">Snoutlings</a></li>
+<li><a href="/pilaro/">Pilaro</a></li>
+<li><a href="/kasa/">MBS Kasa</a></li>
+<li><a href="https://play.google.com/store/apps/developer?id=MBS+Nova+Studio"><span lang="en">Our Google Play page</span><span lang="tr">Google Play sayfamız</span></a></li>
+</ul></div>
+<div><h2><span lang="en">Legal</span><span lang="tr">Yasal</span></h2><ul>
+<li><a href="/privacy/"><span lang="en">Studio privacy policy</span><span lang="tr">Stüdyo gizlilik politikası</span></a></li>
+<li><a href="/jewelia-privacy/"><span lang="en">Jewelia privacy policy</span><span lang="tr">Jewelia gizlilik politikası</span></a></li>
+<li><a href="/jarlings-privacy/"><span lang="en">Jarlings privacy policy</span><span lang="tr">Jarlings gizlilik politikası</span></a></li>
+<li><a href="/puffy-pals-privacy/"><span lang="en">Puffy Pals privacy policy</span><span lang="tr">Puffy Pals gizlilik politikası</span></a></li>
+<li><a href="/shot-happens-privacy/"><span lang="en">Shot Happens privacy policy</span><span lang="tr">Shot Happens gizlilik politikası</span></a></li>
+<li><a href="/shot-happens-terms/"><span lang="en">Shot Happens terms of use</span><span lang="tr">Shot Happens kullanım koşulları</span></a></li>
+<li><a href="/nookworks-privacy/"><span lang="en">Nookworks privacy policy</span><span lang="tr">Nookworks gizlilik politikası</span></a></li>
+<li><a href="/snoutlings-privacy/"><span lang="en">Snoutlings privacy policy</span><span lang="tr">Snoutlings gizlilik politikası</span></a></li>
+<li><a href="/pilaro-privacy/"><span lang="en">Pilaro privacy policy</span><span lang="tr">Pilaro gizlilik politikası</span></a></li>
+<li><a href="https://mbs-kasa.mbsnova.workers.dev/privacy"><span lang="en">MBS Kasa privacy policy</span><span lang="tr">MBS Kasa gizlilik politikası</span></a></li>
+</ul></div>
+<div><h2><span lang="en">Contact</span><span lang="tr">İletişim</span></h2><ul>
+<li><a href="mailto:info@mbsnovastudio.com">info@mbsnovastudio.com</a></li>
+<li><a href="/news/"><span lang="en">News</span><span lang="tr">Haberler</span></a></li>
+<li><a href="/press/"><span lang="en">Press kit</span><span lang="tr">Basın kiti</span></a></li>
+</ul></div></div>
+<div class="fb"><p>© 2026 MBS Nova Studio · MBS Global İnşaat Danışmanlık Sanayi ve Ticaret Ltd. Şti.</p>
+<p lang="en">Google Play and the Google Play logo are trademarks of Google LLC. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. · This site uses no cookies.</p>
+<p lang="tr">Google Play ve Google Play logosu Google LLC'nin, Apple, Apple logosu ve App Store ise Apple Inc.'in ABD'de ve diğer ülkelerde tescilli markalarıdır. · Bu site çerez kullanmaz.</p></div></div></footer>
+<div class="yap" aria-hidden="true"><img src="/assets/img/jewelia-icon.webp" alt="" width="44" height="44"><div><b>Jewelia</b><small><span lang="en">Free</span><span lang="tr">Ücretsiz</span></small></div><div class="st"><a class="bd" href="https://play.google.com/store/apps/details?id=com.mbsgames.jewelia" data-s="play"><img lang="en" src="/assets/img/google-play-en.png" alt="Get Jewelia on Google Play" height="40"><img lang="tr" src="/assets/img/google-play-tr.png" alt="Jewelia: Google Play'den alın" height="40"></a><a class="bd" href="https://apps.apple.com/app/id6833560104" data-s="app"><img lang="en" src="/assets/img/app-store-en.svg" alt="Download Jewelia on the App Store" height="40"><img lang="tr" src="/assets/img/app-store-tr.svg" alt="Jewelia: App Store'dan indirin" height="40"></a></div></div>
+<script src="/assets/js/oyun.js?v=1"></script></body></html>
