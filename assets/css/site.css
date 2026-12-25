@@ -135,12 +135,13 @@ p { margin: 0; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); background: var(--surface-2); }
 
 .lang-switch { display: inline-flex; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
-.lang-switch button {
+.lang-switch button, .lang-switch a {
+  text-decoration: none;
   appearance: none; border: 0; background: transparent; color: var(--dim); cursor: pointer;
   font: 600 .78rem/1 var(--sans); letter-spacing: .08em; padding: 7px 10px; border-radius: 999px;
 }
-.lang-switch button[aria-pressed="true"] { background: var(--gold); color: var(--gold-ink); }
-.lang-switch button:not([aria-pressed="true"]):hover { color: var(--text); }
+.lang-switch button[aria-pressed="true"], .lang-switch a.on { background: var(--gold); color: var(--gold-ink); }
+.lang-switch button:not([aria-pressed="true"]):hover, .lang-switch a:not(.on):hover { color: var(--text); }
 
 .menu-toggle {
   display: none; appearance: none; border: 1px solid var(--line); background: var(--surface); color: var(--text);
@@ -164,7 +165,7 @@ p { margin: 0; }
   .site-header.open .nav { display: flex; }
   .nav a { padding: 12px 14px; border-radius: 12px; font-size: 1rem; }
 }
-@media (max-width: 350px) { .brand-name small { display: none; } }
+@media (max-width: 374px) { .brand-name small { display: none; } }
 
 /* ---------- Buttons ---------- */
 .btn {

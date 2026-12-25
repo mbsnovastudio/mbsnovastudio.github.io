@@ -9,6 +9,9 @@
 <script>(function(d){var l;try{l=localStorage.getItem('lang')}catch(e){}if(l!=='tr'&&l!=='en')l=/^tr\b/i.test(navigator.language||'')?'tr':'en';d.setAttribute('data-lang',l);d.lang=l;d.className+=' js';var t=d.getAttribute('data-title-'+l);if(t)document.title=t})(document.documentElement)</script>
 <meta name="description" content="Pilaro is a one-tap tower stacking game: stop each stone block right over your tower, land perfects to widen it and climb through lava and wind. Free on Google Play.">
 <link rel="canonical" href="https://mbsnovastudio.com/pilaro/">
+<link rel="alternate" hreflang="en" href="https://mbsnovastudio.com/pilaro/">
+<link rel="alternate" hreflang="tr" href="https://mbsnovastudio.com/tr/pilaro/">
+<link rel="alternate" hreflang="x-default" href="https://mbsnovastudio.com/pilaro/">
 <meta name="theme-color" content="#0b0b0e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -16,7 +19,7 @@
 <link rel="preload" href="/assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/img/pilaro-feature.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="/assets/css/site.css?v=7">
+<link rel="stylesheet" href="/assets/css/site.css?v=8">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MBS Nova Studio">
 <meta property="og:url" content="https://mbsnovastudio.com/pilaro/">
@@ -56,7 +59,7 @@
   }
 }
 </script>
-<script src="/assets/js/site.js?v=7" defer></script>
+<script src="/assets/js/site.js?v=8" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -98,7 +101,7 @@
     </nav>
     <div class="lang-switch" role="group" aria-label="Dil / Language">
       <button type="button" data-set-lang="en" aria-pressed="true" title="English">EN</button>
-      <button type="button" data-set-lang="tr" aria-pressed="false" title="Türkçe">TR</button>
+      <a href="/tr/pilaro/" hreflang="tr" data-set-lang="tr" title="Türkçe">TR</a>
     </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menü / Menu">
       <svg class="icon-open" aria-hidden="true"><use href="#i-menu"/></svg>

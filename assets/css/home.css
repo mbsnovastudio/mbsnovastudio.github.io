@@ -17,7 +17,7 @@ header{position:absolute;inset:0 0 auto;z-index:5}header .w{display:flex;align-i
 .br img{width:34px}
 .br small{font:600 10px Inter;letter-spacing:.26em;color:var(--a);margin-left:8px;vertical-align:2px}
 nav{display:flex;gap:26px;font-weight:500}nav a{text-decoration:none;padding:10px 0}
-.ic{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;display:grid;place-items:center;font-weight:600;font-size:14px;background:#0d0f2a55}
+.ic{text-decoration:none;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;display:grid;place-items:center;font-weight:600;font-size:14px;background:#0d0f2a55}
 .mn{display:none}
 .hero{position:relative}
 .vw{position:relative;height:620px;overflow:hidden}

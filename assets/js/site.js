@@ -8,13 +8,17 @@
     var title = root.getAttribute('data-title-' + lang);
     if (title) document.title = title;
     document.querySelectorAll('[data-set-lang]').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang));
+      var on = b.getAttribute('data-set-lang') === lang;
+      if (b.tagName === 'A') b.classList.toggle('on', on); else b.setAttribute('aria-pressed', String(on));
     });
     if (save) { try { localStorage.setItem('lang', lang); } catch (e) { /* storage blocked */ } }
   }
   setLang(root.getAttribute('data-lang') || 'tr', false);
   document.querySelectorAll('[data-set-lang]').forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang'), true); });
+    b.addEventListener('click', function () {
+      if (b.tagName !== 'A') { setLang(b.getAttribute('data-set-lang'), true); return; }
+      try { localStorage.setItem('lang', b.getAttribute('data-set-lang')); } catch (e) { /* storage blocked */ }
+    });
   });
 
   // Header: shadow on scroll + mobile menu
