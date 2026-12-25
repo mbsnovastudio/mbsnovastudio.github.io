@@ -5,7 +5,7 @@ var stop=calm,ps=q('.ps'),vs=q('video');
 function lang(l,k){R.dataset.lang=R.lang=l;document.title=R.dataset[l=='tr'?'titleTr':'titleEn'];document.getElementById('mb').setAttribute('aria-label',l=='tr'?'Menü':'Menu');q('[data-en][data-tr]').forEach(function(i){i.setAttribute('aria-label',i.dataset[l])});lab();if(k)try{localStorage.setItem('lang',l)}catch(e){}}
 function lab(){var tr=R.lang=='tr';ps.forEach(function(b){b.classList.toggle('d',stop);b.setAttribute('aria-label',stop?(tr?'Görüntüyü oynat':'Play motion'):(tr?'Görüntüyü durdur':'Pause motion'))})}
 var l0=R.dataset.sabit||qs.get('lang');if(l0!='tr'&&l0!='en'){try{l0=localStorage.getItem('lang')}catch(e){}if(l0!='tr'&&l0!='en')l0=/^tr\b/i.test(navigator.language||'')?'tr':'en'}lang(l0);
-document.getElementById('lg').onclick=function(e){if(R.dataset.sabit||R.lang=='en'){try{localStorage.setItem('lang',R.lang=='en'?'tr':'en')}catch(x){}}else{e.preventDefault();lang('en',1)}};
+document.getElementById('lg').onclick=function(e){var g=R.dataset.lang;if(R.dataset.sabit||g=='en'){try{localStorage.setItem('lang',g=='en'?'tr':'en')}catch(x){}}else{e.preventDefault();lang('en',1)}};
 var mb=document.getElementById('mb'),nn=document.getElementById('nv');mb.onclick=function(){mb.setAttribute('aria-expanded',nn.classList.toggle('op'))};
 // Klipler yalnız görünürken oynar
 function oy(v,g){v._g=g;if(g&&!stop){if(!v.src&&v.dataset.src)v.src=v.dataset.src;v.play().catch(function(){})}else v.pause()}
