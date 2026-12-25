@@ -86,7 +86,7 @@ var y=[['You saved first, then sent it all in one go.','Önce biriktirdiniz, son
 wn.querySelector('b').textContent='+'+r.S;wn.querySelector('img').src=I+(no?'g-'+z.G[z.G.length-1].k:'ok-on')+'.webp';wn.querySelector('.nw-wp').innerHTML='<span lang="en">'+y[0]+'</span><span lang="tr">'+y[1]+'</span>';wn.querySelector('.nw-q').hidden=sn;wn.querySelector('.nw-mg').hidden=!sn;wn.classList.toggle('sn',sn);
 sonra(function(){if(z.S<b.h)return;wn.hidden=false;st.style.visibility='hidden';if(kb)wn.querySelector(sn?'.nw-lr button':'.nw-q').focus({preventScroll:true})},900,500)}
 function dugme(){oku();$('[data-a=geri]').classList.remove('isa');$('[data-a=geri]').disabled=$('[data-a=bas]').disabled=!gec.length}
-function oku(){var t=R.lang=='tr',a=[];for(var y=0;y<8;y++){var d=[];for(var x=0;x<8;x++)if(z.F[y*8+x])d.push(x+1);if(d.length)a.push((t?(y+1)+'. satırda dolu sütunlar: ':'row '+(y+1)+' has blocks in columns ')+d.join(', '))}
+function oku(){var t=R.lang=='tr',a=[];for(var y=0;y<8;y++){var d=[];for(var x=0;x<8;x++)if(z.F[y*8+x])d.push(x+1);if(d.length)a.push((t?(y+1)+(d.length>1?'. satırda dolu sütunlar: ':'. satırda dolu sütun: '):'row '+(y+1)+(d.length>1?' has blocks in columns ':' has a block in column '))+d.join(', '))}
 z.G.forEach(function(g){a.push(T(AD[g.k][0]+' at row '+(g.y+1)+', column '+(g.x+1),AD[g.k][1]+' '+(g.y+1)+'. satır '+(g.x+1)+'. sütunda'))});b.ok.forEach(function(o){a.push(o[0]=='r'?T('arrow at the end of row ',''):T('arrow at the end of column ',''));a[a.length-1]+=(+o[1]+1)+(t?(o[0]=='r'?'. satırın':'. sütunun')+' sonunda ok':'')});
 $('#nw-oku').textContent=T('8 by 8 board. Target: ','8’e 8 tahta. Hedef: ')+z.S+' / '+b.h+'. '+T('Saved: ','Biriken: ')+z.T+'. '+a.join('; ')+'.'}
 // Seçim, sürükleme ve klavye aynı yoldan geçer
