@@ -28,8 +28,7 @@ gameplay statistics, as described below.</p>
 
 <h2>1. Data stored on your device</h2>
 <p>Your progress (current level, stars, coins, experience, chosen theme and projectile looks, daily missions and rewards, earned achievements,
-until when Shot Happens Plus is active, and the store order numbers of coin packs already paid, so that no order is paid
-twice) is saved only in the game's private storage on your device. We do not receive it.
+until when Shot Happens Plus is active, and the store order numbers of coin packs already credited, so that no order is credited twice) is saved only in the game's private storage on your device. We do not receive it.
 You can delete it by clearing the game's data in your device settings or by uninstalling the game. If device backup is on
 (Google backup or iCloud), this data may be part of your backup, which Google or Apple keeps for you; we cannot access it.</p>
 <p><b>Cloud save (optional, off until you turn it on).</b> If you turn on <b>Themes &rarr; Cloud save</b> (the game asks once,
@@ -37,7 +36,7 @@ after a few levels, and "Not now" means it never asks again), a copy of your gam
 that you can carry on after reinstalling or on a new phone: on Android in Google Play Games (Saved Games, kept in a hidden
 app-data area of your Google account that only this game can read), on iPhone in your iCloud account (iCloud key-value
 storage). The copy holds only game progress: level, stars, coins, experience, theme and looks, daily missions and rewards,
-earned achievements and the store order numbers of coin packs already paid. It holds no name, email, age answer or payment details, and not
+earned achievements and the store order numbers of coin packs already credited. It holds no name, email, age answer or payment details, and not
 the Shot Happens Plus end date, which only the store confirms. We do not receive the copy; Google or Apple keeps it for you
 under their privacy policies until you delete it. On Android, Google Play Games signs you in with your Play Games profile
 (player ID and gamer name) and processes device and app information. You can turn cloud save on or off at any time under
@@ -76,10 +75,9 @@ button on the themes screen, which is shown where the law requires it.</p>
 
 <h2>3. Subscription and purchases (Google Play / App Store)</h2>
 <p>Shot Happens Plus and coin packs are bought and paid through Google Play or Apple's App Store. For a coin pack the store
-gives the game an order number, which the game keeps on your device only to pay each order once. We never see your name, account or payment
+gives the game an order number, which the game keeps on your device only to credit each order once. We never see your name, account or payment
 details. The store tells the game which subscription is active and until when; the game uses this only to unlock the
-premium themes and turn off full-screen ads on this device. At each start the game asks the store again, so a cancelled,
-refunded or expired subscription ends in the game too. Purchase data is handled by Google or Apple under their own privacy
+premium themes and turn off full-screen ads on this device. At each start the game asks the store again, so a refunded or expired subscription ends in the game too; a cancelled one stays active until the end of the period you paid for. Purchase data is handled by Google or Apple under their own privacy
 policies.</p>
 <p><b>Purchase-system diagnostics (Unity Technologies):</b> the purchase library the game uses (Unity In-App Purchasing)
 reports technical diagnostics and usage metrics of the purchase system to Unity: device and app information (for example
@@ -123,7 +121,7 @@ and we keep them only as long as needed to handle your request; ask us and we de
 <ul>
   <li><b>Internet / network state</b> - to load ads and to talk to the store.</li>
   <li><b>Advertising ID</b> (and the related Android ad services permissions) - used by the ad SDK as described above.</li>
-  <li><b>Billing</b> - Google Play subscriptions.</li>
+  <li><b>Billing</b> - Google Play purchases and subscriptions.</li>
   <li><b>Vibration</b> - short haptic feedback during play.</li>
   <li><b>Wake lock / foreground service</b> - added by Google's libraries for their background tasks.</li>
 </ul>
@@ -164,14 +162,13 @@ contact us with any request or question at the address below; we answer within 3
 AdMob) ve Google Play ya da App Store üzerinden alınan isteğe bağlı bir abonelik (Shot Happens Plus) ile altın paketleri sunar. Oyunda hesap yoktur
 ve kendi sunucumuz yoktur: ilerlemeniz cihazınızda kalır; bulut kaydını açarsanız bir kopyası kendi Google Play Games ya da
 iCloud hesabınızda saklanır (1. bölüm). Başarımları açarsanız kazandığınız başarımlar Google Play Games ya da Game Center
-profilinizde görünür (1. bölüm). Reklam hizmeti ve satın alma kütüphanesi aşağıda anlatılan bazı
-cihaz verilerini işler; yalnızca izin seçiminiz izin verirse Google Analytics for Firebase'e anonim oyun istatistikleri
+profilinizde görünür (1. bölüm). Reklam hizmeti ve satın alma kitaplığı aşağıda anlatılan bazı
+cihaz verilerini işler; yalnızca izin seçiminiz buna olanak tanırsa Google Analytics for Firebase'e anonim oyun istatistikleri
 gider.</p>
 
 <h2>1. Cihazınızda saklanan veriler</h2>
 <p>İlerlemeniz (bulunduğunuz bölüm, yıldızlar, altınlar, deneyim puanı, seçtiğiniz tema ve mermi görünümleri, günlük görevler ve
-ödüller, kazanılan başarımlar, Shot Happens Plus'ın ne zamana kadar etkin olduğu ve bir siparişin iki kez ödenmemesi için ödenmiş altın paketlerinin
-mağaza sipariş numaraları) yalnızca oyunun cihazınızdaki özel alanında saklanır. Bu veriler
+ödüller, kazanılan başarımlar, Shot Happens Plus'ın ne zamana kadar etkin olduğu ve bir siparişin altınları iki kez verilmesin diye altınları verilmiş paketlerin mağaza sipariş numaraları) yalnızca oyunun cihazınızdaki özel alanında saklanır. Bu veriler
 bize gelmez. Cihaz ayarlarından oyunun verilerini temizleyerek ya da oyunu kaldırarak silebilirsiniz. Cihaz yedeklemesi
 açıksa (Google yedeği veya iCloud) bu veriler, Google'ın ya da Apple'ın sizin için tuttuğu yedekte yer alabilir; biz bu
 yedeğe erişemeyiz.</p>
@@ -180,15 +177,13 @@ bölümden sonra bir kez sorar; "Şimdi değil" derseniz bir daha sormaz), oyunu
 devam edebilmeniz için ilerlemenizin bir kopyası kendi hesabınızda saklanır: Android'de Google Play Games'te (Kayıtlı
 Oyunlar; Google hesabınızın yalnız bu oyunun okuyabildiği gizli uygulama verisi alanında), iPhone'da iCloud hesabınızda
 (iCloud anahtar-değer deposu). Kopyada yalnız oyun ilerlemesi vardır: bölüm, yıldızlar, altınlar, deneyim, tema ve
-görünümler, günlük görevler ve ödüller, kazanılan başarımlar, ödenmiş altın paketlerinin mağaza sipariş numaraları. Ad, e-posta, yaş cevabı ve
+görünümler, günlük görevler ve ödüller, kazanılan başarımlar, altınları verilmiş paketlerin mağaza sipariş numaraları. Ad, e-posta, yaş cevabı ve
 ödeme bilgisi, ayrıca yalnız mağazanın doğruladığı Shot Happens Plus bitiş tarihi kopyada yoktur. Kopyayı biz almayız;
-Google ya da Apple onu siz silene kadar kendi gizlilik politikalarıyla sizin için saklar. Android'de Google Play Games sizi
-Play Games profilinizle (oyuncu kimliği ve oyuncu adı) giriş yaptırır ve cihaz ile uygulama bilgilerini işler. Bulut kaydını
+Google ya da Apple onu siz silene kadar kendi gizlilik politikalarıyla sizin için saklar. Android'de Google Play Games, Play Games profilinizle (oyuncu kimliği ve oyuncu adı) oturumunuzu açar, cihaz ve uygulama bilgilerini işler. Bulut kaydını
 Temalar &rarr; Bulut kaydı'ndan istediğiniz zaman açıp kapatabilirsiniz; kapatınca kayıt durur. Kopyayı silmek için Google
 Play Games ayarlarından (Android) ya da iCloud depolama ayarlarından (iPhone) oyunun verisini silin.</p>
 
-<p><b>Başarımlar (isteğe bağlı, yalnız siz isterseniz).</b> <b>Temalar &rarr; Başarımlar</b>'a dokunursanız oyun sizi
-Google Play Games'e (Android) ya da Game Center'a (iPhone) giriş yaptırır ve başarım listenizi orada açar. Oyun yalnız kendi
+<p><b>Başarımlar (isteğe bağlı, yalnız siz isterseniz).</b> <b>Temalar &rarr; Başarımlar</b>'a dokunursanız oyun, Google Play Games (Android) ya da Game Center (iPhone) oturumunuzu açar ve başarım listenizi orada gösterir. Oyun yalnız kendi
 başarımlarından hangilerini kazandığınızı gönderir (örneğin "10. bölümü geç"); ad, e-posta, yaş cevabı, altın ya da satın alma
 göndermez. Google ya da Apple başarımlarınızı oyuncu kimliğiniz ve oyuncu adınızla Play Games ya da Game Center profilinizde
 kendi gizlilik politikalarıyla saklar ve giriş için cihaz ile uygulama bilgilerini işler; diğer oyuncuların bunları görüp
@@ -204,30 +199,29 @@ Shot Happens Plus etkinken hiç gösterilmez; Plus etkinken ikinci şans için r
 Google ile paylaşır:</p>
 <ul>
   <li><b>IP adresi</b> (genel, kesin olmayan konumu tahmin etmek için kullanılabilir);</li>
-  <li><b>Cihaz tanımlayıcıları</b>: Android'de reklam kimliği ve uygulama grubu kimliği; iPhone'da satıcı tanımlayıcısı (oyun izleme
-  izni istemez, bu yüzden reklam tanımlayıcısı IDFA kullanılmaz);</li>
+  <li><b>Cihaz tanımlayıcıları</b>: Android'de reklam kimliği ve uygulama grubu kimliği; iPhone'da satıcı tanımlayıcısı (oyun takip izni istemez, bu yüzden reklam tanımlayıcısı IDFA kullanılmaz);</li>
   <li>Oyunla ve reklamlarla <b>etkileşimler</b> (örneğin açılış, dokunma, video izleme);</li>
   <li>Oyunun ve SDK'nın performansıyla ilgili <b>tanılama</b> bilgileri.</li>
 </ul>
 <p>Bu veriler aktarım sırasında şifrelenir ve Google tarafından <a href="https://policies.google.com/privacy?hl=tr">Google
-Gizlilik Politikası</a> kapsamında işlenir. Reklam kimliğinizi cihaz ayarlarından sıfırlayabilir, silebilir ya da kişiselleştirilmiş
+Gizlilik Politikası</a> kapsamında işlenir; ayrıca bkz. <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google'ın iş ortağı uygulamalardan gelen verileri nasıl kullandığı</a>. Reklam kimliğinizi cihaz ayarlarından sıfırlayabilir, silebilir ya da kişiselleştirilmiş
 reklamları kapatabilirsiniz.</p>
-<p><b>Onay (AEA, Birleşik Krallık, İsviçre ve yasanın gerektirdiği diğer yerler):</b> oyun, herhangi bir reklam istemeden
-önce Google'ın onay formunu (User Messaging Platform) gösterir. Seçiminizi, yasanın gerektirdiği yerlerde temalar ekranında
+<p><b>İzin (AEA, Birleşik Krallık, İsviçre ve yasanın gerektirdiği diğer yerler):</b> oyun, herhangi bir reklam istemeden
+önce Google'ın izin formunu (User Messaging Platform) gösterir. Seçiminizi, yasanın gerektirdiği yerlerde temalar ekranında
 görünen GİZLİLİK TERCİHLERİ düğmesiyle istediğiniz zaman değiştirebilirsiniz.</p>
 
 <h2>3. Abonelik ve satın almalar (Google Play / App Store)</h2>
 <p>Shot Happens Plus ve altın paketleri, Google Play ya da Apple App Store üzerinden alınır ve ödenir. Altın paketinde mağaza
-oyuna bir sipariş numarası verir; oyun bunu yalnızca her siparişi bir kez ödemek için cihazınızda tutar. Adınızı, hesabınızı veya ödeme
+oyuna bir sipariş numarası verir; oyun bunu yalnızca her siparişin altınlarını bir kez vermek için cihazınızda tutar. Adınızı, hesabınızı veya ödeme
 bilgilerinizi hiçbir zaman görmeyiz. Mağaza oyuna hangi aboneliğin ne zamana kadar etkin olduğunu bildirir; oyun bunu
 yalnızca bu cihazda premium temaları açmak ve tam ekran reklamları kapatmak için kullanır. Oyun her açılışta mağazaya
-yeniden sorar; iptal edilen, iade edilen ya da süresi dolan abonelik oyunda da sona erer. Satın alma verileri Google veya
+yeniden sorar; iade edilen ya da süresi dolan abonelik oyunda da sona erer. İptal ettiğiniz abonelik ise ödediğiniz dönemin sonuna kadar etkin kalır. Satın alma verileri Google veya
 Apple tarafından kendi gizlilik politikalarına göre işlenir.</p>
-<p><b>Satın alma sistemi tanılaması (Unity Technologies):</b> oyunun kullandığı satın alma kütüphanesi (Unity In-App
+<p><b>Satın alma sistemi tanılaması (Unity Technologies):</b> oyunun kullandığı satın alma kitaplığı (Unity In-App
 Purchasing), satın alma sisteminin teknik tanılama ve kullanım ölçümlerini Unity'ye bildirir: cihaz ve uygulama bilgisi
 (örneğin cihaz modeli, işletim sistemi, uygulama sürümü), Unity hizmetlerinin kurulum ve proje için ürettiği tanımlayıcılar,
 satın alma olayları (örneğin mağaza bağlantısı, satın almanın başlaması, tamamlanması veya başarısız olması, ürün) ve hata
-tanılaması. Adınız, hesabınız veya ödeme bilgileriniz değil. Veriler aktarım sırasında şifrelenir ve Unity tarafından
+tanılaması. Bunlara adınız, hesabınız veya ödeme bilgileriniz dahil değildir. Veriler aktarım sırasında şifrelenir ve Unity tarafından
 <a href="https://unity.com/legal/privacy-policy">Unity Gizlilik Politikası</a> kapsamında işlenir.</p>
 
 <h2>4. Oyun motoru ve oyun istatistikleri</h2>
@@ -247,7 +241,7 @@ reklam kimliğinize değil, Firebase'in bu kurulum için oluşturduğu rastgele 
 Firebase'in reklam kimliği toplamasını kapatır ve istatistikleri reklam ya da reklam kişiselleştirmesi için kullanmaz.
 Firebase ayrıca cihaz ve uygulama bilgisini (örneğin cihaz modeli, işletim sistemi, uygulama sürümü, dil) ve IP adresini
 işler; IP adresinden yaklaşık konum (ülke ya da bölge) çıkarır, IP adresinin kendisi Google Analytics'te saklanmaz.
-Toplama her açılışta, izin seçiminiz izin verene kadar <b>kapalıdır</b>: iznin gerektiği yerlerde (örneğin AEA, Birleşik
+Toplama her açılışta, izin seçiminiz buna olanak tanıyana kadar <b>kapalıdır</b>: iznin gerektiği yerlerde (örneğin AEA, Birleşik
 Krallık ve İsviçre) yalnızca izin formunda cihazda depolamaya ve ölçüme izin verirseniz açılır (seçiminizi GİZLİLİK
 TERCİHLERİ düğmesiyle değiştirebilirsiniz); diğer yerlerde 18 yaşından küçük değilseniz açıktır. 18 yaş altındaki
 oyuncular hiç ölçülmez (7. bölüm). Google olay verilerini Google Analytics mülkümüzde ayarlı saklama süresi (2 ay) boyunca
@@ -256,20 +250,19 @@ tutar ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikas
 toplu raporları görürüz.</p>
 
 <h2>5. Geri bildirim</h2>
-<p>Temalar ekranındaki GERİ BİLDİRİM düğmesiyle hata bildirebilir, öneri gönderebilir ya da şikayette bulunabilirsiniz. Düğme,
+<p>Temalar ekranındaki GERİ BİLDİRİM düğmesiyle hata bildirebilir, öneri gönderebilir ya da şikâyette bulunabilirsiniz. Düğme,
 info@mbsnovastudio.com adresine hazır bir mesajla kendi e-posta uygulamanızı açar; e-postayı siz göndermedikçe hiçbir şey
 gönderilmez ve göndermeden önce tamamını okuyup değiştirebilirsiniz. Mesajınızın yanında seçtiğiniz konu, oyun sürümü, cihaz
-modeliniz, işletim sisteminiz ve oyunun dili yer alır; böylece sorunları yeniden oluşturabiliriz. Yazdığınız e-posta adresi de
-bize ulaşır. Bu e-postaları yalnızca size yanıt vermek, oyunu düzeltmek ve geliştirmek için kullanırız; kimseyle paylaşmaz,
+modeliniz, işletim sisteminiz ve oyunun dili yer alır; böylece sorunları yeniden oluşturabiliriz. E-postayı gönderdiğiniz adres de bize ulaşır. Bu e-postaları yalnızca size yanıt vermek, oyunu düzeltmek ve geliştirmek için kullanırız; kimseyle paylaşmaz,
 reklam için kullanmayız ve yalnızca talebinizi sonuçlandırmak için gereken süre boyunca saklarız; isterseniz sileriz.</p>
 
 <h2>6. İzinler</h2>
 <ul>
-  <li><b>İnternet / ağ durumu</b> - reklamları yüklemek ve mağazayla konuşmak için.</li>
+  <li><b>İnternet / ağ durumu</b> - reklamları yüklemek ve mağazayla iletişim kurmak için.</li>
   <li><b>Reklam kimliği</b> (ve ilgili Android reklam hizmetleri izinleri) - yukarıda anlatıldığı gibi reklam SDK'sı kullanır.</li>
-  <li><b>Faturalandırma</b> - Google Play abonelikleri.</li>
+  <li><b>Faturalandırma</b> - Google Play satın almaları ve abonelikleri.</li>
   <li><b>Titreşim</b> - oyun sırasında kısa dokunsal geri bildirim.</li>
-  <li><b>Uyanık tutma / ön plan hizmeti</b> - Google kütüphanelerinin arka plan işleri için eklenir.</li>
+  <li><b>Uyanık tutma / ön plan hizmeti</b> - Google kitaplıklarının arka plan işleri için eklenir.</li>
 </ul>
 
 <h2>7. Çocuklar</h2>

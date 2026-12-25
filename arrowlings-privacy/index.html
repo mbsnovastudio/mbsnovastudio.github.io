@@ -133,7 +133,7 @@ değiştirebilirsiniz; kapattığınızda toplama durur ve cihazda tutulan anali
 kullanır ve şunları gönderir:</p>
 <ul>
   <li>Bölüm olayları: bir bölümün başlaması, kazanılması ya da kaybedilmesi; bölüm numarası, kaçıncı deneme olduğu, tekrar
-  oynanıp oynanmadığı, kullanılan yardım düzeyi ("Okçu Desteği"), ulaşılan oda, oyun süresi ve canlanılıp canlanılmadığı;</li>
+  oynanıp oynanmadığı, kullanılan yardım düzeyi ("Okçu Desteği"), ulaşılan oda, oyun süresi ve yeniden canlanıp canlanmadığınız;</li>
   <li>Firebase Analytics'in kendiliğinden topladığı veriler: uygulama örneği kimliği (bu kurulum için rastgele bir kimlik;
   adınıza ya da hesabınıza bağlı değildir), cihaz modeli, işletim sistemi ve sürümü, uygulama sürümü, dil, ülke (IP adresinden
   çıkarılır; IP adresinin kendisi Google Analytics'te saklanmaz) ve ilk açılış, oturumlar, kullanım süresi gibi uygulama
@@ -151,11 +151,11 @@ silinir.</p>
 Adınızı, hesabınızı veya ödeme bilgilerinizi hiçbir zaman görmeyiz. Mağaza oyuna ne satın aldığınızı ve hangi aboneliğin etkin
 olduğunu bildirir; oyun bunu yalnızca bu cihazda elmasları ve Kulüp ayrıcalıklarını vermek için kullanır. Satın alma verileri
 Google veya Apple tarafından kendi gizlilik politikaları kapsamında işlenir.</p>
-<p><b>Satın alma sistemi tanılamaları (Unity Technologies):</b> oyunun kullandığı satın alma kütüphanesi (Unity In-App
+<p><b>Satın alma sistemi tanılamaları (Unity Technologies):</b> oyunun kullandığı satın alma kitaplığı (Unity In-App
 Purchasing), satın alma sisteminin teknik tanılamalarını ve kullanım ölçümlerini Unity'ye bildirir: cihaz ve uygulama bilgisi
 (örneğin cihaz modeli, işletim sistemi, uygulama sürümü), Unity hizmetlerinin kurulum ve proje için ürettiği kimlikler, satın
 alma sistemi olayları (örneğin mağaza bağlantısı, satın almanın başlaması, tamamlanması ya da başarısız olması, ürün) ve hata
-tanılamaları. Adınız, hesabınız veya ödeme bilgileriniz değil. Bu veriler aktarım sırasında şifrelenir ve Unity tarafından
+tanılamaları. Bunlara adınız, hesabınız veya ödeme bilgileriniz dahil değildir. Bu veriler aktarım sırasında şifrelenir ve Unity tarafından
 <a href="https://unity.com/legal/privacy-policy">Unity Gizlilik Politikası</a> kapsamında işlenir.</p>
 
 <h2>4. Oyun motoru</h2>
@@ -164,19 +164,19 @@ işletim sistemi, grafik donanımı) <a href="https://unity.com/legal/privacy-po
 Unity Technologies'e gönderebilir. Oyun Unity Analytics kullanmaz.</p>
 
 <h2>5. Geri bildirim</h2>
-<p><b>Ayarlar &gt; Geri bildirim</b> ile hata bildirebilir, öneride bulunabilir ya da şikayet edebilirsiniz. Bu düğme kendi
+<p><b>Ayarlar &gt; Geri bildirim</b> ile hata bildirebilir, öneride bulunabilir ya da şikâyet edebilirsiniz. Bu düğme kendi
 e-posta uygulamanızı info@mbsnovastudio.com adresine hazır bir mesajla açar; e-postayı siz göndermedikçe hiçbir şey gitmez ve
 hepsini önceden okuyup değiştirebilirsiniz. Mesajınızın yanında, sorunları yeniden üretebilmemiz için seçtiğiniz konu, oyun
-sürümü, cihaz modeliniz, işletim sistemi ve oyunun dili yer alır. Yazdığınız e-posta adresini de alırız. Bu e-postaları
+sürümü, cihaz modeliniz, işletim sistemi ve oyunun dili yer alır. E-postayı gönderdiğiniz adres de bize ulaşır. Bu e-postaları
 yalnızca size cevap vermek ve oyunu düzeltip geliştirmek için kullanırız, paylaşmayız, reklam için kullanmayız ve yalnızca
 isteğinizi karşılamak için gereken süre kadar saklarız; isterseniz sileriz.</p>
 
 <h2>6. İzinler</h2>
 <ul>
-  <li>İnternet / ağ durumu - istatistikleri göndermek (izin verdiyseniz) ve mağazayla konuşmak için.</li>
+  <li>İnternet / ağ durumu - istatistikleri göndermek (izin verdiyseniz) ve mağazayla iletişim kurmak için.</li>
   <li>Faturalandırma - Google Play satın almaları ve abonelikleri.</li>
   <li>Titreşim - oyun sırasında kısa dokunsal geri bildirim (Ayarlar'dan kapatılabilir).</li>
-  <li>Uyanık tutma - Google kütüphanelerinin arka plan işleri için eklenir.</li>
+  <li>Uyanık tutma - Google kitaplıklarının arka plan işleri için eklenir.</li>
 </ul>
 <p>Oyun reklam kimliği iznini, konumu, kişileri, kamerayı, mikrofonu ya da dosyaları istemez.</p>
 
@@ -186,7 +186,7 @@ yaşın altındaki çocuklardan bilerek kişisel veri toplamayız.</p>
 <p><b>Mağazadan gelen yaş aralığı.</b> Android'de oyun açılırken Google Play'den yaş aralığınızı ister (Google'ın sunduğu
 yerlerde Google Play Age Signals; iOS'ta Apple'ın Declared Age Range özelliği aynı şekilde kullanılacak). Bu bilgi tek bir iş
 için kullanılır: aralık 18 yaşın altında olduğunuzu gösteriyorsa oyun hiçbir istatistik göndermez (Firebase Analytics toplaması
-kapatılır ve cihazdaki verisi silinir) ve istatistik izni sormaz. Yaş aralığı cihazınızda kalır: bize, Google Analytics'e ya da
+kapatılır ve cihazdaki verisi silinir) ve istatistik izni istemez. Yaş aralığı cihazınızda kalır: bize, Google Analytics'e ya da
 başka birine gönderilmez; reklam, profil çıkarma ya da analiz için kullanılmaz. Oyun cihazda yalnızca 18 yaş altındaki oyuncu
 için istatistiklerin kapalı olduğunu hatırlar. Yaş aralığı yoksa oyun 2. bölümde anlatıldığı gibi çalışır.</p>
 
