@@ -30,5 +30,7 @@ o._ac=function(){if(o._a||o._d)return;o._a=1;if(calm)return;var t0;koy(4);reques
 var oi=new IntersectionObserver(function(E){E.forEach(function(e){if(e.isIntersecting)setTimeout(e.target._ac,140*q('.oda').indexOf(e.target))})},{threshold:.4});q('.oda').forEach(function(o){oi.observe(o)});
 q('.sec button').forEach(function(b){b.onclick=function(){q('.sec button').forEach(function(x){x.setAttribute('aria-pressed',x==b)});q('.oda').forEach(function(o){o.classList.toggle('on',o.dataset.k==b.dataset.k)})}});
 // Telefonda sabit mağaza düğmesi: sayfadaki düğmeler görünmüyorken
-var yp=document.querySelector('.yap'),gr=new Set();var bi=new IntersectionObserver(function(E){E.forEach(function(e){gr[e.isIntersecting?'add':'delete'](e.target)});var ac=!gr.size;yp.classList.toggle('ac',ac);yp.setAttribute('aria-hidden',!ac)});q('main .st').forEach(function(s){bi.observe(s)});
+// iPhone Safari'de Apple'ın kendi şeridi üstte görünür; o zaman bu çubuk çıkmaz
+var srt=document.querySelector('meta[name=apple-itunes-app]')&&/iphone|ipod/i.test(ua)&&/version\/[\d.]+.*safari/i.test(ua)&&!/crios|fxios|edgios|gsa\/|fban|fbav|instagram/i.test(ua);
+var yp=document.querySelector('.yap'),gr=new Set();var bi=new IntersectionObserver(function(E){E.forEach(function(e){gr[e.isIntersecting?'add':'delete'](e.target)});var ac=!gr.size&&!srt;yp.classList.toggle('ac',ac);yp.setAttribute('aria-hidden',!ac)});q('main .st').forEach(function(s){bi.observe(s)});
 })();
